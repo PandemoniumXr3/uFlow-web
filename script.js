@@ -2,7 +2,7 @@
    uFlow — script.js
    1. Language (English / Dutch)
    2. Header + mobile menu
-   3. Beta form (Netlify Forms)
+   3. Beta form (sends to email via FormSubmit)
    ========================================================================== */
 
 /* 1. LANGUAGE --------------------------------------------------------------
@@ -177,7 +177,5 @@ if (form) {
     } finally {
       submit.removeAttribute("aria-busy");
     }
-  });
-}
   });
 }
