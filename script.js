@@ -65,8 +65,12 @@ document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeMenu(
 document.querySelectorAll("[data-year]").forEach((el) => { el.textContent = new Date().getFullYear(); });
 
 /* 3. BETA FORM --------------------------------------------------------------
-   Netlify Forms stores every submission (Netlify → your site → Forms).
-   The success message only shows after Netlify confirms it received it. */
+   Every registration is emailed to MY_EMAIL (below)
+   through FormSubmit (formsubmit.co). The success message only shows after
+   FormSubmit confirms it was sent. */
+
+const MY_EMAIL = "mxramirez@pm.me"; // ← PUT YOUR WORK EMAIL HERE
+
 const form = document.querySelector("#beta-form");
 
 if (form) {
@@ -139,22 +143,33 @@ if (form) {
 
     if (!navigator.onLine) return showAlert("offline");
 
-    // Put the ticked features in one field so Netlify stores them together.
-    form.elements.features.value = [...form.querySelectorAll("input[name=feature]:checked")].map((c) => c.value).join(", ");
-    form.elements.language.value = document.documentElement.classList.contains("nl") ? "nl" : "en";
-
-    const data = new FormData(form);
-    data.delete("feature");
-    data.set("email", email);
+    const features = [...form.querySelectorAll("input[name=feature]:checked")].map((c) => c.value).join(", ");
+    const nl = document.documentElement.classList.contains("nl");
+    const data = {
+      _subject: "New uFlow beta registration: " + form.elements.firstName.value.trim(),
+      _template: "table",
+      _honey: form.elements["bot-field"].value,
+      "First name": form.elements.firstName.value.trim(),
+      Email: email,
+      Phone: form.querySelector("input[name=platform]:checked").value,
+      Features: features || "-",
+      "Current app": form.elements.currentApp.value.trim() || "-",
+      "Wants help with": form.elements.goal.value.trim() || "-",
+      Language: nl ? "nl" : "en",
+      Source: form.elements.source.value,
+      Consent: "yes — privacy policy + beta emails",
+      _replyto: email,
+    };
 
     submit.setAttribute("aria-busy", "true");
     try {
-      const res = await fetch("/", {
+      const res = await fetch("https://formsubmit.co/ajax/" + MY_EMAIL, {
         method: "POST",
-        headers: { "Content-Type": "application/x-www-form-urlencoded" },
-        body: new URLSearchParams(data).toString(),
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify(data),
       });
-      if (!res.ok) throw new Error(String(res.status));
+      const json = await res.json().catch(() => ({}));
+      if (!res.ok || String(json.success) !== "true") throw new Error(json.message || String(res.status));
       try { localStorage.setItem("uflow-beta", JSON.stringify([...done, email])); } catch (e) {}
       showResult("success");
     } catch (err) {
@@ -162,5 +177,7 @@ if (form) {
     } finally {
       submit.removeAttribute("aria-busy");
     }
+  });
+}
   });
 }
