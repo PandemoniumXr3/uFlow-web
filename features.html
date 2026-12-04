@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-nl="Functies — uFlow">Features — uFlow</title>
+  <meta name="description" content="Today, Recipes, Smart Stock, Groceries, Nutrition, Budget and Meal Planning — and how they work together.">
+  <meta name="theme-color" content="#020a1c">
+  <link rel="canonical" href="https://uflow-ios-app.netlify.app/features">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="uFlow">
+  <meta property="og:title" content="Features — uFlow">
+  <meta property="og:description" content="Today, Recipes, Smart Stock, Groceries, Nutrition, Budget and Meal Planning — and how they work together.">
+  <meta property="og:url" content="https://uflow-ios-app.netlify.app/features">
+  <meta property="og:image" content="https://uflow-ios-app.netlify.app/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" href="geist.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <!-- Show Dutch straight away if it was chosen before (prevents a flash of English) -->
+  <script>try{if(localStorage.getItem("lang")==="nl"||location.search.indexOf("lang=nl")>-1)document.documentElement.classList.add("nl")}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main"><span lang="en">Skip to content</span><span lang="nl">Naar de inhoud</span></a>
+
+<!-- ===================== HEADER ===================== -->
+<header class="header">
+  <div class="container header-bar">
+    <a href="index.html" class="logo" aria-label="uFlow — home"><img src="logo.webp" alt="" width="30" height="30">uFlow</a>
+    <nav class="nav" aria-label="Main"><a href="features.html"><span lang="en">Features</span><span lang="nl">Functies</span></a><a href="index.html#how"><span lang="en">How it works</span><span lang="nl">Hoe het werkt</span></a><a href="about.html"><span lang="en">About</span><span lang="nl">Over</span></a><a href="index.html#faq">FAQ</a></nav>
+    <div class="header-actions">
+      <div class="lang" role="group" aria-label="Language / Taal"><button type="button" data-lang="en" aria-pressed="true">en</button><button type="button" data-lang="nl" aria-pressed="false">nl</button></div>
+      <a class="btn btn-primary" href="beta.html#register"><span lang="en">Join the Beta</span><span lang="nl">Doe mee met de beta</span></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Menu">
+        <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobile-menu">
+    <nav class="container" aria-label="Mobile">
+      <a href="features.html"><span lang="en">Features</span><span lang="nl">Functies</span></a><a href="index.html#how"><span lang="en">How it works</span><span lang="nl">Hoe het werkt</span></a><a href="about.html"><span lang="en">About</span><span lang="nl">Over</span></a><a href="index.html#faq">FAQ</a>
+      <div class="lang" role="group" aria-label="Language / Taal"><button type="button" data-lang="en" aria-pressed="true">en</button><button type="button" data-lang="nl" aria-pressed="false">nl</button></div>
+      <a class="btn btn-primary" href="beta.html#register"><span lang="en">Join the Beta</span><span lang="nl">Doe mee met de beta</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="bg-dark page-hero">
+  <div class="grid-lines"></div>
+  <div class="glow" style="width:40rem;height:30rem;right:0;top:-10rem"></div>
+  <div class="container rise">
+    <p class="eyebrow"><span lang="en">Features</span><span lang="nl">Functies</span></p>
+    <h1 class="display"><span lang="en">Everything food, in detail.</span><span lang="nl">Alles rond eten, in detail.</span></h1>
+    <p class="lead"><span lang="en">Every feature below is part of the current TestFlight beta unless marked otherwise. Features may still change.</span><span lang="nl">Elke functie hieronder zit in de huidige TestFlight-beta, tenzij anders aangegeven. Functies kunnen nog veranderen.</span></p>
+    <nav class="chip-nav"><a href="#today"><span lang="en">Today</span><span lang="nl">Vandaag</span></a><a href="#recipes"><span lang="en">Recipe Gallery</span><span lang="nl">Receptengalerij</span></a><a href="#stock"><span lang="en">Smart Stock</span><span lang="nl">Slimme voorraad</span></a><a href="#groceries"><span lang="en">Grocery Lists</span><span lang="nl">Boodschappenlijsten</span></a><a href="#nutrition"><span lang="en">Nutrition Mode</span><span lang="nl">Voedingsmodus</span></a><a href="#budget"><span lang="en">Budget Mode</span><span lang="nl">Budgetmodus</span></a><a href="#planning"><span lang="en">Meal Planning</span><span lang="nl">Maaltijdplanning</span></a><a href="#demo"><span lang="en">Demo Mode</span><span lang="nl">Demomodus</span></a></nav>
+  </div>
+</section>
+
+<section id="today" class="section bg-paper" style="scroll-margin-top:4rem">
+  <div class="container feature-detail">
+    <div class="reveal">
+      <p style="display:flex;align-items:center;gap:.75rem"><span class="num">01</span><span class="badge badge-beta">In beta</span></p>
+      <h2 class="headline"><span lang="en">Today</span><span lang="nl">Vandaag</span></h2>
+      <p class="tagline"><span lang="en">Your food day at a glance.</span><span lang="nl">Je eetdag in één oogopslag.</span></p>
+      <p class="lead"><span lang="en">What's planned, what's running low, and what today costs — on one screen.</span><span lang="nl">Wat er gepland is, wat bijna op is, en wat vandaag kost — op één scherm.</span></p>
+      <h3 class="small-head"><span lang="en">In everyday use</span><span lang="nl">In het dagelijks gebruik</span></h3>
+      <ul class="dash-list"><li><span lang="en">Open the app at 17:30 and see tonight's dinner is ready to cook.</span><span lang="nl">Open de app om 17:30 en zie dat het avondeten klaar is om te koken.</span></li><li><span lang="en">Notice the milk runs out tomorrow before it does.</span><span lang="nl">Zie dat de melk morgen op is, voordat het zover is.</span></li></ul>
+      <h3 class="small-head"><span lang="en">Connects to</span><span lang="nl">Verbonden met</span></h3>
+      <div class="links"><a href="#planning"><span lang="en">Meal Planning</span><span lang="nl">Maaltijdplanning</span></a><a href="#stock"><span lang="en">Smart Stock</span><span lang="nl">Slimme voorraad</span></a><a href="#budget"><span lang="en">Budget Mode</span><span lang="nl">Budgetmodus</span></a></div>
+    </div>
+    <div class="visual reveal"><div class="phone "><span class="concept"><span lang="en">Concept preview</span><span lang="nl">Conceptweergave</span></span><img src="phone-today.webp" width="300" height="627" alt="" loading="lazy"></div></div>
+  </div>
+</section>
+<section id="recipes" class="section bg-white" style="scroll-margin-top:4rem">
+  <div class="container feature-detail flip">
+    <div class="reveal">
+      <p style="display:flex;align-items:center;gap:.75rem"><span class="num">02</span><span class="badge badge-beta">In beta</span></p>
+      <h2 class="headline"><span lang="en">Recipe Gallery</span><span lang="nl">Receptengalerij</span></h2>
+      <p class="tagline"><span lang="en">Your recipes, beautifully kept.</span><span lang="nl">Je recepten, mooi bewaard.</span></p>
+      <p class="lead"><span lang="en">A personal collection with photos, ingredients and steps, linked to what's in your kitchen.</span><span lang="nl">Een persoonlijke collectie met foto's, ingrediënten en stappen, gekoppeld aan wat er in je keuken ligt.</span></p>
+      <h3 class="small-head"><span lang="en">In everyday use</span><span lang="nl">In het dagelijks gebruik</span></h3>
+      <ul class="dash-list"><li><span lang="en">See at a glance which recipes you can cook right now.</span><span lang="nl">Zie direct welke recepten je nu kunt maken.</span></li><li><span lang="en">Save the family pasta with photo, steps and portions.</span><span lang="nl">Bewaar de familiepasta met foto, stappen en porties.</span></li></ul>
+      <h3 class="small-head"><span lang="en">Connects to</span><span lang="nl">Verbonden met</span></h3>
+      <div class="links"><a href="#stock"><span lang="en">Smart Stock</span><span lang="nl">Slimme voorraad</span></a><a href="#nutrition"><span lang="en">Nutrition Mode</span><span lang="nl">Voedingsmodus</span></a><a href="#budget"><span lang="en">Budget Mode</span><span lang="nl">Budgetmodus</span></a></div>
+    </div>
+    <div class="visual reveal"><div class="phone "><span class="concept"><span lang="en">Concept preview</span><span lang="nl">Conceptweergave</span></span><img src="phone-recipes.webp" width="300" height="627" alt="" loading="lazy"></div></div>
+  </div>
+</section>
+<section id="stock" class="section bg-paper" style="scroll-margin-top:4rem">
+  <div class="container feature-detail">
+    <div class="reveal">
+      <p style="display:flex;align-items:center;gap:.75rem"><span class="num">03</span><span class="badge badge-beta">In beta</span></p>
+      <h2 class="headline"><span lang="en">Smart Stock</span><span lang="nl">Slimme voorraad</span></h2>
+      <p class="tagline"><span lang="en">Know what's in your kitchen.</span><span lang="nl">Weet wat er in je keuken ligt.</span></p>
+      <p class="lead"><span lang="en">An inventory that updates from purchases and confirmed meals, not from guesswork.</span><span lang="nl">Een voorraad die bijgewerkt wordt door aankopen en bevestigde maaltijden, niet door gokwerk.</span></p>
+      <h3 class="small-head"><span lang="en">In everyday use</span><span lang="nl">In het dagelijks gebruik</span></h3>
+      <ul class="dash-list"><li><span lang="en">Check if there's rice before you leave the shop.</span><span lang="nl">Check of er nog rijst is voordat je de winkel uitloopt.</span></li><li><span lang="en">Spot what needs to be used up this week.</span><span lang="nl">Zie wat deze week op moet.</span></li></ul>
+      <h3 class="small-head"><span lang="en">Connects to</span><span lang="nl">Verbonden met</span></h3>
+      <div class="links"><a href="#groceries"><span lang="en">Grocery Lists</span><span lang="nl">Boodschappenlijsten</span></a><a href="#recipes"><span lang="en">Recipe Gallery</span><span lang="nl">Receptengalerij</span></a><a href="#planning"><span lang="en">Meal Planning</span><span lang="nl">Maaltijdplanning</span></a></div>
+    </div>
+    <div class="visual reveal"><div class="phone "><span class="concept"><span lang="en">Concept preview</span><span lang="nl">Conceptweergave</span></span><img src="phone-stock.webp" width="300" height="627" alt="" loading="lazy"></div></div>
+  </div>
+</section>
+<section id="groceries" class="section bg-white" style="scroll-margin-top:4rem">
+  <div class="container feature-detail flip">
+    <div class="reveal">
+      <p style="display:flex;align-items:center;gap:.75rem"><span class="num">04</span><span class="badge badge-beta">In beta</span></p>
+      <h2 class="headline"><span lang="en">Grocery Lists</span><span lang="nl">Boodschappenlijsten</span></h2>
+      <p class="tagline"><span lang="en">Lists that write themselves.</span><span lang="nl">Lijsten die zichzelf schrijven.</span></p>
+      <p class="lead"><span lang="en">Build your list from planned meals and low stock. Tick items off and log what you paid.</span><span lang="nl">Bouw je lijst op uit geplande maaltijden en lage voorraad. Vink af en noteer wat je betaalde.</span></p>
+      <h3 class="small-head"><span lang="en">In everyday use</span><span lang="nl">In het dagelijks gebruik</span></h3>
+      <ul class="dash-list"><li><span lang="en">Plan three dinners and get exactly the extras you need.</span><span lang="nl">Plan drie avondmaaltijden en krijg precies wat je extra nodig hebt.</span></li><li><span lang="en">Record prices while shopping, not afterwards.</span><span lang="nl">Noteer prijzen tijdens het boodschappen doen, niet achteraf.</span></li></ul>
+      <h3 class="small-head"><span lang="en">Connects to</span><span lang="nl">Verbonden met</span></h3>
+      <div class="links"><a href="#planning"><span lang="en">Meal Planning</span><span lang="nl">Maaltijdplanning</span></a><a href="#stock"><span lang="en">Smart Stock</span><span lang="nl">Slimme voorraad</span></a><a href="#budget"><span lang="en">Budget Mode</span><span lang="nl">Budgetmodus</span></a></div>
+    </div>
+    <div class="visual reveal"><img class="panel" src="panel-groceries.webp" width="340" alt="" loading="lazy"></div>
+  </div>
+</section>
+<section id="nutrition" class="section bg-paper" style="scroll-margin-top:4rem">
+  <div class="container feature-detail">
+    <div class="reveal">
+      <p style="display:flex;align-items:center;gap:.75rem"><span class="num">05</span><span class="badge badge-beta">In beta</span></p>
+      <h2 class="headline"><span lang="en">Nutrition Mode</span><span lang="nl">Voedingsmodus</span></h2>
+      <p class="tagline"><span lang="en">Optional. Transparent. Yours to correct.</span><span lang="nl">Optioneel. Transparant. Zelf aan te passen.</span></p>
+      <p class="lead"><span lang="en">Daily and per-meal nutrition when you want it, switched off when you don't.</span><span lang="nl">Voeding per dag en per maaltijd als je dat wilt, uitgeschakeld als je dat niet wilt.</span></p>
+      <h3 class="small-head"><span lang="en">In everyday use</span><span lang="nl">In het dagelijks gebruik</span></h3>
+      <ul class="dash-list"><li><span lang="en">See what a recipe portion contains before you cook it.</span><span lang="nl">Zie wat een portie bevat voordat je gaat koken.</span></li><li><span lang="en">Fix a value when a product label differs.</span><span lang="nl">Pas een waarde aan als het etiket afwijkt.</span></li></ul>
+      <h3 class="small-head"><span lang="en">Connects to</span><span lang="nl">Verbonden met</span></h3>
+      <div class="links"><a href="#recipes"><span lang="en">Recipe Gallery</span><span lang="nl">Receptengalerij</span></a><a href="#planning"><span lang="en">Meal Planning</span><span lang="nl">Maaltijdplanning</span></a></div>
+    </div>
+    <div class="visual reveal"><div class="phone "><span class="concept"><span lang="en">Concept preview</span><span lang="nl">Conceptweergave</span></span><img src="phone-nutrition.webp" width="300" height="627" alt="" loading="lazy"></div></div>
+  </div>
+</section>
+<section id="budget" class="section bg-white" style="scroll-margin-top:4rem">
+  <div class="container feature-detail flip">
+    <div class="reveal">
+      <p style="display:flex;align-items:center;gap:.75rem"><span class="num">06</span><span class="badge badge-beta">In beta</span></p>
+      <h2 class="headline"><span lang="en">Budget Mode</span><span lang="nl">Budgetmodus</span></h2>
+      <p class="tagline"><span lang="en">What food really costs.</span><span lang="nl">Wat eten echt kost.</span></p>
+      <p class="lead"><span lang="en">Actual spending and estimated meal costs, kept clearly apart.</span><span lang="nl">Werkelijke uitgaven en geschatte maaltijdkosten, duidelijk gescheiden.</span></p>
+      <h3 class="small-head"><span lang="en">In everyday use</span><span lang="nl">In het dagelijks gebruik</span></h3>
+      <ul class="dash-list"><li><span lang="en">See what this week's groceries actually cost.</span><span lang="nl">Zie wat de boodschappen van deze week echt kostten.</span></li><li><span lang="en">Know a homemade meal's ingredient cost per portion.</span><span lang="nl">Weet de ingrediëntkosten per portie van een zelfgemaakte maaltijd.</span></li></ul>
+      <h3 class="small-head"><span lang="en">Connects to</span><span lang="nl">Verbonden met</span></h3>
+      <div class="links"><a href="#groceries"><span lang="en">Grocery Lists</span><span lang="nl">Boodschappenlijsten</span></a><a href="#recipes"><span lang="en">Recipe Gallery</span><span lang="nl">Receptengalerij</span></a></div>
+    </div>
+    <div class="visual reveal"><div class="phone "><span class="concept"><span lang="en">Concept preview</span><span lang="nl">Conceptweergave</span></span><img src="phone-budget.webp" width="300" height="627" alt="" loading="lazy"></div></div>
+  </div>
+</section>
+<section id="planning" class="section bg-paper" style="scroll-margin-top:4rem">
+  <div class="container feature-detail">
+    <div class="reveal">
+      <p style="display:flex;align-items:center;gap:.75rem"><span class="num">07</span><span class="badge badge-beta">In beta</span></p>
+      <h2 class="headline"><span lang="en">Meal Planning</span><span lang="nl">Maaltijdplanning</span></h2>
+      <p class="tagline"><span lang="en">Plan without commitment.</span><span lang="nl">Plannen zonder verplichtingen.</span></p>
+      <p class="lead"><span lang="en">Lay out the week. Plans feed your grocery list but never touch your stock until confirmed.</span><span lang="nl">Zet je week klaar. Plannen vullen je boodschappenlijst, maar raken je voorraad pas als je ze bevestigt.</span></p>
+      <h3 class="small-head"><span lang="en">In everyday use</span><span lang="nl">In het dagelijks gebruik</span></h3>
+      <ul class="dash-list"><li><span lang="en">Plan Monday to Friday in a few minutes.</span><span lang="nl">Plan maandag tot vrijdag in een paar minuten.</span></li><li><span lang="en">Move Wednesday's meal to Thursday without breaking anything.</span><span lang="nl">Schuif woensdag naar donderdag zonder dat er iets breekt.</span></li></ul>
+      <h3 class="small-head"><span lang="en">Connects to</span><span lang="nl">Verbonden met</span></h3>
+      <div class="links"><a href="#recipes"><span lang="en">Recipe Gallery</span><span lang="nl">Receptengalerij</span></a><a href="#groceries"><span lang="en">Grocery Lists</span><span lang="nl">Boodschappenlijsten</span></a><a href="#today"><span lang="en">Today</span><span lang="nl">Vandaag</span></a></div>
+    </div>
+    <div class="visual reveal"><img class="panel" src="panel-plan.webp" width="340" alt="" loading="lazy"></div>
+  </div>
+</section>
+<section id="demo" class="section bg-white" style="scroll-margin-top:4rem">
+  <div class="container feature-detail flip">
+    <div class="reveal">
+      <p style="display:flex;align-items:center;gap:.75rem"><span class="num">08</span><span class="badge badge-beta">In beta</span></p>
+      <h2 class="headline"><span lang="en">Demo Mode</span><span lang="nl">Demomodus</span></h2>
+      <p class="tagline"><span lang="en">Look around before you commit.</span><span lang="nl">Kijk rond voordat je begint.</span></p>
+      <p class="lead"><span lang="en">Explore uFlow with sample data, so you can see how everything connects before entering your own.</span><span lang="nl">Verken uFlow met voorbeeldgegevens, zodat je ziet hoe alles samenhangt voordat je je eigen gegevens invoert.</span></p>
+      <h3 class="small-head"><span lang="en">In everyday use</span><span lang="nl">In het dagelijks gebruik</span></h3>
+      <ul class="dash-list"><li><span lang="en">Try the full flow in two minutes.</span><span lang="nl">Probeer de hele flow in twee minuten.</span></li><li><span lang="en">Show a friend how it works without sharing your data.</span><span lang="nl">Laat een vriend zien hoe het werkt zonder je eigen gegevens te delen.</span></li></ul>
+      <h3 class="small-head"><span lang="en">Connects to</span><span lang="nl">Verbonden met</span></h3>
+      <div class="links"><a href="#today"><span lang="en">Today</span><span lang="nl">Vandaag</span></a><a href="#recipes"><span lang="en">Recipe Gallery</span><span lang="nl">Receptengalerij</span></a><a href="#stock"><span lang="en">Smart Stock</span><span lang="nl">Slimme voorraad</span></a></div>
+    </div>
+    <div class="visual reveal"><img class="panel" src="panel-demo.webp" width="340" alt="" loading="lazy"></div>
+  </div>
+</section>
+<!-- HOW IT WORKS -->
+<section id="how" class="section bg-dark">
+  <div class="grid-lines" style="opacity:.6"></div>
+  <div class="container">
+    <div class="reveal"><div class="max-3xl"><p class="eyebrow"><span lang="en">How it works</span><span lang="nl">Hoe het werkt</span></p><h2 class="headline h2"><span lang="en">From shop to plate, one connected loop.</span><span lang="nl">Van winkel tot bord, één verbonden kringloop.</span></h2><p class="lead"><span lang="en">Planning a meal and eating it are separate steps. A plan never changes your stock or your numbers — only a confirmed meal does. So your kitchen always reflects reality, not intentions.</span><span lang="nl">Een maaltijd plannen en hem eten zijn twee aparte stappen. Een planning verandert nooit je voorraad of je cijfers — alleen een bevestigde maaltijd doet dat. Zo laat je keuken altijd de werkelijkheid zien, niet je voornemens.</span></p></div></div>
+    <ol class="steps reveal"><li><span class="step-dot">01</span><div><h3><span lang="en">Groceries</span><span lang="nl">Boodschappen</span></h3><p><span lang="en">Make a list from your plans and what's running low.</span><span lang="nl">Maak een lijst op basis van je planning en wat bijna op is.</span></p></div></li><li><span class="step-dot">02</span><div><h3><span lang="en">Purchases</span><span lang="nl">Aankopen</span></h3><p><span lang="en">Tick off what you bought, at the price you paid.</span><span lang="nl">Vink af wat je kocht, tegen de prijs die je betaalde.</span></p></div></li><li><span class="step-dot">03</span><div><h3><span lang="en">Stock</span><span lang="nl">Voorraad</span></h3><p><span lang="en">Purchases land in your kitchen inventory.</span><span lang="nl">Aankopen komen in je keukenvoorraad terecht.</span></p></div></li><li><span class="step-dot">04</span><div><h3><span lang="en">Recipes</span><span lang="nl">Recepten</span></h3><p><span lang="en">Recipes check your stock for what's available.</span><span lang="nl">Recepten checken je voorraad op wat beschikbaar is.</span></p></div></li><li><span class="step-dot plan">05</span><div><h3><span lang="en">Meal planning</span><span lang="nl">Planning</span></h3><p><span lang="en">Plan meals for the week. Nothing is used yet.</span><span lang="nl">Plan maaltijden voor de week. Er wordt nog niets gebruikt.</span></p></div></li><li><span class="step-dot confirm">06</span><div><h3><span lang="en">Confirmed</span><span lang="nl">Bevestigd</span></h3><p><span lang="en">Confirm what you ate. Stock, cost and nutrition update.</span><span lang="nl">Bevestig wat je at. Voorraad, kosten en voeding worden bijgewerkt.</span></p></div></li></ol>
+    <div class="plan-vs reveal">
+      <div>
+        <p class="eyebrow"><span lang="en">Planned</span><span lang="nl">Gepland</span></p>
+        <p class="big"><span lang="en">Intention. Changes nothing.</span><span lang="nl">Voornemen. Verandert niets.</span></p>
+        <div class="days" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+      </div>
+      <div>
+        <p class="eyebrow"><span lang="en">Confirmed</span><span lang="nl">Bevestigd</span></p>
+        <p class="big"><span lang="en">Reality. Updates stock, cost and nutrition.</span><span lang="nl">Werkelijkheid. Werkt voorraad, kosten en voeding bij.</span></p>
+        <div class="days solid" aria-hidden="true"><span class="on"></span><span class="on"></span><span></span><span></span><span></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOUNDING BETA -->
+<section id="beta" class="section bg-dark">
+  <div class="glow" style="width:60rem;height:24rem;left:50%;bottom:-10rem;transform:translateX(-50%);filter:blur(120px);background:rgb(1 96 246/.2)"></div>
+  <div class="container beta-grid">
+    <div class="reveal"><div class=""><p class="eyebrow">Founding beta</p><h2 class="headline h2"><span lang="en">Help build uFlow.</span><span lang="nl">Bouw mee aan uFlow.</span></h2><p class="lead"><span lang="en">We're inviting a small group of founding testers to use uFlow on iPhone through Apple TestFlight. You get early access. We get honest feedback.</span><span lang="nl">We nodigen een kleine groep founding testers uit om uFlow op iPhone te gebruiken via Apple TestFlight. Jij krijgt vroege toegang. Wij krijgen eerlijke feedback.</span></p></div><a class="btn btn-primary btn-lg" style="margin-top:2.5rem" href="beta.html#register"><span lang="en">Apply as founding tester</span><span lang="nl">Aanmelden als founding tester</span> <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></div>
+    <div class="reveal">
+      <dl class="hairline-grid beta-points"><div><dt><span lang="en">Free during the beta</span><span lang="nl">Gratis tijdens de beta</span></dt><dd><span lang="en">No payment, no card details.</span><span lang="nl">Geen betaling, geen kaartgegevens.</span></dd></div><div><dt><span lang="en">Early access</span><span lang="nl">Vroege toegang</span></dt><dd><span lang="en">Use uFlow before it's public.</span><span lang="nl">Gebruik uFlow voordat het openbaar is.</span></dd></div><div><dt><span lang="en">Real influence</span><span lang="nl">Echte invloed</span></dt><dd><span lang="en">Your feedback decides what gets built and fixed.</span><span lang="nl">Jouw feedback bepaalt wat er gebouwd en gerepareerd wordt.</span></dd></div><div><dt><span lang="en">Honesty welcome</span><span lang="nl">Eerlijkheid gewenst</span></dt><dd><span lang="en">Tell us what's confusing or broken. That's the point.</span><span lang="nl">Vertel ons wat onduidelijk of kapot is. Daar gaat het om.</span></dd></div><div><dt><span lang="en">Things will change</span><span lang="nl">Dingen veranderen</span></dt><dd><span lang="en">Features may move, change or disappear during the beta.</span><span lang="nl">Functies kunnen tijdens de beta verschuiven, veranderen of verdwijnen.</span></dd></div><div><dt><span lang="en">iPhone first</span><span lang="nl">Eerst iPhone</span></dt><dd><span lang="en">The beta runs on iPhone through TestFlight.</span><span lang="nl">De beta draait op iPhone via TestFlight.</span></dd></div></dl>
+      <p class="fine"><span lang="en">Beta access is free for the duration of the beta. It does not include free access after public launch.</span><span lang="nl">Betatoegang is gratis zolang de beta loopt. Het geeft geen gratis toegang na de publieke lancering.</span></p>
+    </div>
+  </div>
+</section>
+<div class="bg-paper" style="padding-top:6rem"></div>
+<!-- FINAL CALL TO ACTION -->
+<section class="bg-paper" style="padding-bottom:6rem">
+  <div class="container">
+    <div class="cta-box reveal">
+      <div class="cta-chevron blur"><svg viewBox="0 0 200 160" aria-hidden="true" fill="none"><defs><linearGradient id="chev2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0160f6"></stop><stop offset="0.45" stop-color="#379dfd"></stop><stop offset="1" stop-color="#93dcfd"></stop></linearGradient></defs><path d="M30 140 L100 20 L170 140" stroke="url(#chev2)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+      <div class="cta-chevron"><svg viewBox="0 0 200 160" aria-hidden="true" fill="none"><defs><linearGradient id="chev3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0160f6"></stop><stop offset="0.45" stop-color="#379dfd"></stop><stop offset="1" stop-color="#93dcfd"></stop></linearGradient></defs><path d="M30 140 L100 20 L170 140" stroke="url(#chev3)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+      <h2 class="display"><span lang="en">Join the future of food management.</span><span lang="nl">Doe mee aan de toekomst van eten organiseren.</span></h2>
+      <p><span lang="en">A small group of founding testers. Free during the beta. Your feedback shapes what uFlow becomes.</span><span lang="nl">Een kleine groep founding testers. Gratis tijdens de beta. Jouw feedback bepaalt wat uFlow wordt.</span></p>
+      <div class="row">
+        <a class="btn btn-primary btn-lg" href="beta.html#register"><span lang="en">Join the Beta</span><span lang="nl">Doe mee met de beta</span> <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        <small><span lang="en">iPhone first · TestFlight</span><span lang="nl">Eerst iPhone · TestFlight</span></small>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="logo"><img src="logo.webp" alt="" width="30" height="30">uFlow</a>
+        <p class="tagline"><span lang="en">One app. Everything food.</span><span lang="nl">Eén app. Alles rond eten.</span></p>
+        <div class="lang" role="group" aria-label="Language / Taal"><button type="button" data-lang="en" aria-pressed="true">en</button><button type="button" data-lang="nl" aria-pressed="false">nl</button></div>
+      </div>
+      <div><h2>Product</h2><ul><li><a href="features.html"><span lang="en">Features</span><span lang="nl">Functies</span></a></li><li><a href="index.html#how"><span lang="en">How it works</span><span lang="nl">Hoe het werkt</span></a></li><li><a href="beta.html#register"><span lang="en">Join the Beta</span><span lang="nl">Doe mee met de beta</span></a></li><li><a href="beta.html"><span lang="en">Beta information</span><span lang="nl">Beta-informatie</span></a></li><li><a href="index.html#faq">FAQ</a></li></ul></div><div><h2><span lang="en">Company</span><span lang="nl">Over</span></h2><ul><li><a href="about.html"><span lang="en">About</span><span lang="nl">Over</span></a></li><li><a href="support.html">Contact</a></li></ul></div><div><h2><span lang="en">Legal</span><span lang="nl">Juridisch</span></h2><ul><li><a href="privacy.html"><span lang="en">Privacy Policy</span><span lang="nl">Privacybeleid</span></a></li><li><a href="terms.html"><span lang="en">Terms of Use</span><span lang="nl">Gebruiksvoorwaarden</span></a></li><li><a href="support.html">Support</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <div><p><span lang="en">uFlow is in beta. Nutrition and cost figures are estimates for information only and are not medical or financial advice.</span><span lang="nl">uFlow is in beta. Voedings- en kostencijfers zijn schattingen, alleen ter informatie, en geen medisch of financieel advies.</span></p><p><span lang="en">iPhone and TestFlight are trademarks of Apple Inc.</span><span lang="nl">iPhone en TestFlight zijn handelsmerken van Apple Inc.</span></p></div>
+      <p>© <span data-year>2026</span> uFlow. <span lang="en">All rights reserved.</span><span lang="nl">Alle rechten voorbehouden.</span></p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

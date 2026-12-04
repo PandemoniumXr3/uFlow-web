@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-nl="Over uFlow — uFlow">About — uFlow</title>
+  <meta name="description" content="Why uFlow exists, and who is building it.">
+  <meta name="theme-color" content="#020a1c">
+  <link rel="canonical" href="https://uflow-ios-app.netlify.app/about">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="uFlow">
+  <meta property="og:title" content="About — uFlow">
+  <meta property="og:description" content="Why uFlow exists, and who is building it.">
+  <meta property="og:url" content="https://uflow-ios-app.netlify.app/about">
+  <meta property="og:image" content="https://uflow-ios-app.netlify.app/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" href="geist.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <!-- Show Dutch straight away if it was chosen before (prevents a flash of English) -->
+  <script>try{if(localStorage.getItem("lang")==="nl"||location.search.indexOf("lang=nl")>-1)document.documentElement.classList.add("nl")}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main"><span lang="en">Skip to content</span><span lang="nl">Naar de inhoud</span></a>
+
+<!-- ===================== HEADER ===================== -->
+<header class="header">
+  <div class="container header-bar">
+    <a href="index.html" class="logo" aria-label="uFlow — home"><img src="logo.webp" alt="" width="30" height="30">uFlow</a>
+    <nav class="nav" aria-label="Main"><a href="features.html"><span lang="en">Features</span><span lang="nl">Functies</span></a><a href="index.html#how"><span lang="en">How it works</span><span lang="nl">Hoe het werkt</span></a><a href="about.html"><span lang="en">About</span><span lang="nl">Over</span></a><a href="index.html#faq">FAQ</a></nav>
+    <div class="header-actions">
+      <div class="lang" role="group" aria-label="Language / Taal"><button type="button" data-lang="en" aria-pressed="true">en</button><button type="button" data-lang="nl" aria-pressed="false">nl</button></div>
+      <a class="btn btn-primary" href="beta.html#register"><span lang="en">Join the Beta</span><span lang="nl">Doe mee met de beta</span></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Menu">
+        <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobile-menu">
+    <nav class="container" aria-label="Mobile">
+      <a href="features.html"><span lang="en">Features</span><span lang="nl">Functies</span></a><a href="index.html#how"><span lang="en">How it works</span><span lang="nl">Hoe het werkt</span></a><a href="about.html"><span lang="en">About</span><span lang="nl">Over</span></a><a href="index.html#faq">FAQ</a>
+      <div class="lang" role="group" aria-label="Language / Taal"><button type="button" data-lang="en" aria-pressed="true">en</button><button type="button" data-lang="nl" aria-pressed="false">nl</button></div>
+      <a class="btn btn-primary" href="beta.html#register"><span lang="en">Join the Beta</span><span lang="nl">Doe mee met de beta</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="bg-dark page-hero">
+  <div class="grid-lines"></div>
+  <div class="glow" style="width:40rem;height:30rem;right:0;top:-10rem"></div>
+  <div class="container rise">
+    <p class="eyebrow"><span lang="en">About</span><span lang="nl">Over</span></p>
+    <h1 class="display"><span lang="en">Built because food admin shouldn't be a second job.</span><span lang="nl">Gebouwd omdat eten organiseren geen tweede baan zou moeten zijn.</span></h1>
+    
+    
+  </div>
+</section>
+
+<section class="section bg-white"><div class="container about-grid"><div></div><div class="about-text reveal"><p class="first"><span lang="en">uFlow started with a simple frustration: the information you need to eat well and spend sensibly already exists — it's just scattered across apps, notes and memory.</span><span lang="nl">uFlow begon met een simpele frustratie: de informatie die je nodig hebt om goed te eten en verstandig uit te geven bestaat al — ze zit alleen verspreid over apps, notities en je geheugen.</span></p><p class=""><span lang="en">Recipes don't know what's in your kitchen. Shopping lists don't know what you're cooking. Nutrition trackers make you type every meal again. Nothing connects, so you do the connecting by hand.</span><span lang="nl">Recepten weten niet wat er in je keuken ligt. Boodschappenlijsten weten niet wat je kookt. Voedingsapps laten je elke maaltijd opnieuw typen. Niets is verbonden, dus jij doet het verbinden met de hand.</span></p><p class=""><span lang="en">uFlow treats food as one system. Enter something once, and every part of the app can use it.</span><span lang="nl">uFlow behandelt eten als één systeem. Voer iets één keer in, en elk onderdeel van de app kan het gebruiken.</span></p></div></div></section>
+<section class="section bg-paper"><div class="container about-grid">
+  <p class="eyebrow reveal"><span lang="en">Who's building it</span><span lang="nl">Wie het bouwt</span></p>
+  <p class="reveal about-text"><span class="first" style="display:block"><span lang="en">uFlow is designed and built by Mike Ramirez, an independent designer and developer based in Groningen, the Netherlands.</span><span lang="nl">uFlow wordt ontworpen en gebouwd door Mike Ramirez, een onafhankelijke designer en developer uit Groningen.</span></span></p>
+</div></section>
+<section class="section bg-white"><div class="container">
+  <p class="eyebrow reveal"><span lang="en">How we build</span><span lang="nl">Hoe we bouwen</span></p>
+  <dl class="hairline-grid principles" style="margin-top:2.5rem"><div class="reveal"><span class="num">01</span><dt><span lang="en">Honest by default</span><span lang="nl">Standaard eerlijk</span></dt><dd><span lang="en">Clear labels for what's finished, what's in beta and what's planned.</span><span lang="nl">Duidelijke labels voor wat af is, wat in beta is en wat gepland staat.</span></dd></div><div class="reveal"><span class="num">02</span><dt><span lang="en">Your data, your device</span><span lang="nl">Jouw gegevens, jouw apparaat</span></dt><dd><span lang="en">Local first. Anything that leaves your phone will be explained before it does.</span><span lang="nl">Lokaal eerst. Alles wat je telefoon verlaat, leggen we uit voordat het gebeurt.</span></dd></div><div class="reveal"><span class="num">03</span><dt><span lang="en">No diet culture</span><span lang="nl">Geen dieetcultuur</span></dt><dd><span lang="en">Nutrition is information you can switch off — never a target or a judgement.</span><span lang="nl">Voeding is informatie die je kunt uitzetten — nooit een doel of een oordeel.</span></dd></div><div class="reveal"><span class="num">04</span><dt><span lang="en">Small and careful</span><span lang="nl">Klein en zorgvuldig</span></dt><dd><span lang="en">A small beta, read closely, improved quickly.</span><span lang="nl">Een kleine beta, goed gelezen, snel verbeterd.</span></dd></div></dl>
+</div></section>
+<div class="bg-paper" style="padding-top:6rem"></div>
+<!-- FINAL CALL TO ACTION -->
+<section class="bg-paper" style="padding-bottom:6rem">
+  <div class="container">
+    <div class="cta-box reveal">
+      <div class="cta-chevron blur"><svg viewBox="0 0 200 160" aria-hidden="true" fill="none"><defs><linearGradient id="chev2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0160f6"></stop><stop offset="0.45" stop-color="#379dfd"></stop><stop offset="1" stop-color="#93dcfd"></stop></linearGradient></defs><path d="M30 140 L100 20 L170 140" stroke="url(#chev2)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+      <div class="cta-chevron"><svg viewBox="0 0 200 160" aria-hidden="true" fill="none"><defs><linearGradient id="chev3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0160f6"></stop><stop offset="0.45" stop-color="#379dfd"></stop><stop offset="1" stop-color="#93dcfd"></stop></linearGradient></defs><path d="M30 140 L100 20 L170 140" stroke="url(#chev3)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+      <h2 class="display"><span lang="en">Join the future of food management.</span><span lang="nl">Doe mee aan de toekomst van eten organiseren.</span></h2>
+      <p><span lang="en">A small group of founding testers. Free during the beta. Your feedback shapes what uFlow becomes.</span><span lang="nl">Een kleine groep founding testers. Gratis tijdens de beta. Jouw feedback bepaalt wat uFlow wordt.</span></p>
+      <div class="row">
+        <a class="btn btn-primary btn-lg" href="beta.html#register"><span lang="en">Join the Beta</span><span lang="nl">Doe mee met de beta</span> <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        <small><span lang="en">iPhone first · TestFlight</span><span lang="nl">Eerst iPhone · TestFlight</span></small>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="logo"><img src="logo.webp" alt="" width="30" height="30">uFlow</a>
+        <p class="tagline"><span lang="en">One app. Everything food.</span><span lang="nl">Eén app. Alles rond eten.</span></p>
+        <div class="lang" role="group" aria-label="Language / Taal"><button type="button" data-lang="en" aria-pressed="true">en</button><button type="button" data-lang="nl" aria-pressed="false">nl</button></div>
+      </div>
+      <div><h2>Product</h2><ul><li><a href="features.html"><span lang="en">Features</span><span lang="nl">Functies</span></a></li><li><a href="index.html#how"><span lang="en">How it works</span><span lang="nl">Hoe het werkt</span></a></li><li><a href="beta.html#register"><span lang="en">Join the Beta</span><span lang="nl">Doe mee met de beta</span></a></li><li><a href="beta.html"><span lang="en">Beta information</span><span lang="nl">Beta-informatie</span></a></li><li><a href="index.html#faq">FAQ</a></li></ul></div><div><h2><span lang="en">Company</span><span lang="nl">Over</span></h2><ul><li><a href="about.html"><span lang="en">About</span><span lang="nl">Over</span></a></li><li><a href="support.html">Contact</a></li></ul></div><div><h2><span lang="en">Legal</span><span lang="nl">Juridisch</span></h2><ul><li><a href="privacy.html"><span lang="en">Privacy Policy</span><span lang="nl">Privacybeleid</span></a></li><li><a href="terms.html"><span lang="en">Terms of Use</span><span lang="nl">Gebruiksvoorwaarden</span></a></li><li><a href="support.html">Support</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <div><p><span lang="en">uFlow is in beta. Nutrition and cost figures are estimates for information only and are not medical or financial advice.</span><span lang="nl">uFlow is in beta. Voedings- en kostencijfers zijn schattingen, alleen ter informatie, en geen medisch of financieel advies.</span></p><p><span lang="en">iPhone and TestFlight are trademarks of Apple Inc.</span><span lang="nl">iPhone en TestFlight zijn handelsmerken van Apple Inc.</span></p></div>
+      <p>© <span data-year>2026</span> uFlow. <span lang="en">All rights reserved.</span><span lang="nl">Alle rechten voorbehouden.</span></p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

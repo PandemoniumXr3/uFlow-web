@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-nl="Support — uFlow">Support — uFlow</title>
+  <meta name="description" content="Get help with uFlow, TestFlight and beta feedback.">
+  <meta name="theme-color" content="#020a1c">
+  <link rel="canonical" href="https://uflow-ios-app.netlify.app/support">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="uFlow">
+  <meta property="og:title" content="Support — uFlow">
+  <meta property="og:description" content="Get help with uFlow, TestFlight and beta feedback.">
+  <meta property="og:url" content="https://uflow-ios-app.netlify.app/support">
+  <meta property="og:image" content="https://uflow-ios-app.netlify.app/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" href="geist.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <!-- Show Dutch straight away if it was chosen before (prevents a flash of English) -->
+  <script>try{if(localStorage.getItem("lang")==="nl"||location.search.indexOf("lang=nl")>-1)document.documentElement.classList.add("nl")}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main"><span lang="en">Skip to content</span><span lang="nl">Naar de inhoud</span></a>
+
+<!-- ===================== HEADER ===================== -->
+<header class="header">
+  <div class="container header-bar">
+    <a href="index.html" class="logo" aria-label="uFlow — home"><img src="logo.webp" alt="" width="30" height="30">uFlow</a>
+    <nav class="nav" aria-label="Main"><a href="features.html"><span lang="en">Features</span><span lang="nl">Functies</span></a><a href="index.html#how"><span lang="en">How it works</span><span lang="nl">Hoe het werkt</span></a><a href="about.html"><span lang="en">About</span><span lang="nl">Over</span></a><a href="index.html#faq">FAQ</a></nav>
+    <div class="header-actions">
+      <div class="lang" role="group" aria-label="Language / Taal"><button type="button" data-lang="en" aria-pressed="true">en</button><button type="button" data-lang="nl" aria-pressed="false">nl</button></div>
+      <a class="btn btn-primary" href="beta.html#register"><span lang="en">Join the Beta</span><span lang="nl">Doe mee met de beta</span></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Menu">
+        <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobile-menu">
+    <nav class="container" aria-label="Mobile">
+      <a href="features.html"><span lang="en">Features</span><span lang="nl">Functies</span></a><a href="index.html#how"><span lang="en">How it works</span><span lang="nl">Hoe het werkt</span></a><a href="about.html"><span lang="en">About</span><span lang="nl">Over</span></a><a href="index.html#faq">FAQ</a>
+      <div class="lang" role="group" aria-label="Language / Taal"><button type="button" data-lang="en" aria-pressed="true">en</button><button type="button" data-lang="nl" aria-pressed="false">nl</button></div>
+      <a class="btn btn-primary" href="beta.html#register"><span lang="en">Join the Beta</span><span lang="nl">Doe mee met de beta</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="bg-dark page-hero">
+  <div class="grid-lines"></div>
+  <div class="glow" style="width:40rem;height:30rem;right:0;top:-10rem"></div>
+  <div class="container rise">
+    <p class="eyebrow">Support</p>
+    <h1 class="display"><span lang="en">How can we help?</span><span lang="nl">Waarmee kunnen we helpen?</span></h1>
+    <p class="lead"><span lang="en">uFlow is in beta, so things may break. When they do, we want to know.</span><span lang="nl">uFlow is in beta, dus er kan iets misgaan. Als dat gebeurt, willen we het weten.</span></p>
+    
+  </div>
+</section>
+
+<section class="section bg-white" style="padding-block:5rem">
+  <div class="container support-grid">
+    <div class="support-card dark reveal">
+      <p class="eyebrow">Contact</p>
+      <p><span lang="en">Email us for help, bug reports or questions about your data. We aim to reply within a few working days.</span><span lang="nl">Mail ons voor hulp, bugmeldingen of vragen over je gegevens. We proberen binnen een paar werkdagen te reageren.</span></p>
+      <!-- CONTACT EMAIL: replace the line below with your address, for example:
+           <a class="mail" href="mailto:hello@uflow.app">hello@uflow.app</a> -->
+      <p style="margin-top:2rem;padding:.75rem 1rem;border-radius:.75rem;background:rgb(255 255 255/.06);font-size:.875rem"><span lang="en">A support email address will be published here before release.</span><span lang="nl">Een support-e-mailadres wordt hier vóór de release gepubliceerd.</span></p>
+    </div>
+    <div class="support-card light reveal">
+      <p class="eyebrow"><span lang="en">Your data</span><span lang="nl">Je gegevens</span></p>
+      <p><span lang="en">Questions about your data, or want an application removed from our beta list? Email us and we'll handle it. See the Privacy Policy for details.</span><span lang="nl">Vragen over je gegevens, of wil je je aanmelding van de betalijst laten verwijderen? Mail ons en we regelen het. Zie het privacybeleid voor details.</span></p>
+      <a class="link" href="privacy.html"><span lang="en">Privacy Policy</span><span lang="nl">Privacybeleid</span> →</a>
+    </div>
+  </div>
+</section>
+<section class="section bg-paper" style="padding-block:5rem">
+  <div class="container two-col">
+    <div class="reveal"><h2 class="headline h3"><span lang="en">Installing the beta</span><span lang="nl">De beta installeren</span></h2><ol class="ruled num-list"><li><span class="num">01</span><span><span lang="en">Install TestFlight from the App Store on your iPhone.</span><span lang="nl">Installeer TestFlight uit de App Store op je iPhone.</span></span></li><li><span class="num">02</span><span><span lang="en">Open the invite link we sent you, on the same iPhone.</span><span lang="nl">Open de uitnodigingslink die we je stuurden, op dezelfde iPhone.</span></span></li><li><span class="num">03</span><span><span lang="en">Tap Accept, then Install. uFlow appears on your home screen.</span><span lang="nl">Tik op Accepteer en daarna op Installeer. uFlow verschijnt op je beginscherm.</span></span></li><li><span class="num">04</span><span><span lang="en">Updates arrive through TestFlight. Turn on automatic updates there.</span><span lang="nl">Updates komen via TestFlight. Zet daar automatische updates aan.</span></span></li></ol></div>
+    <div class="reveal"><h2 class="headline h3"><span lang="en">Giving useful feedback</span><span lang="nl">Bruikbare feedback geven</span></h2><p class="lead"><span lang="en">The fastest way: take a screenshot in uFlow. TestFlight offers to send it as feedback, with your device details attached.</span><span lang="nl">De snelste manier: maak een screenshot in uFlow. TestFlight biedt aan om die als feedback te sturen, met je apparaatgegevens erbij.</span></p><ul class="tiles"><li><span lang="en">What you were trying to do</span><span lang="nl">Wat je probeerde te doen</span></li><li><span lang="en">What you expected</span><span lang="nl">Wat je verwachtte</span></li><li><span lang="en">What happened instead</span><span lang="nl">Wat er in plaats daarvan gebeurde</span></li><li><span lang="en">Whether it happens every time</span><span lang="nl">Of het elke keer gebeurt</span></li></ul></div>
+  </div>
+</section>
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="logo"><img src="logo.webp" alt="" width="30" height="30">uFlow</a>
+        <p class="tagline"><span lang="en">One app. Everything food.</span><span lang="nl">Eén app. Alles rond eten.</span></p>
+        <div class="lang" role="group" aria-label="Language / Taal"><button type="button" data-lang="en" aria-pressed="true">en</button><button type="button" data-lang="nl" aria-pressed="false">nl</button></div>
+      </div>
+      <div><h2>Product</h2><ul><li><a href="features.html"><span lang="en">Features</span><span lang="nl">Functies</span></a></li><li><a href="index.html#how"><span lang="en">How it works</span><span lang="nl">Hoe het werkt</span></a></li><li><a href="beta.html#register"><span lang="en">Join the Beta</span><span lang="nl">Doe mee met de beta</span></a></li><li><a href="beta.html"><span lang="en">Beta information</span><span lang="nl">Beta-informatie</span></a></li><li><a href="index.html#faq">FAQ</a></li></ul></div><div><h2><span lang="en">Company</span><span lang="nl">Over</span></h2><ul><li><a href="about.html"><span lang="en">About</span><span lang="nl">Over</span></a></li><li><a href="support.html">Contact</a></li></ul></div><div><h2><span lang="en">Legal</span><span lang="nl">Juridisch</span></h2><ul><li><a href="privacy.html"><span lang="en">Privacy Policy</span><span lang="nl">Privacybeleid</span></a></li><li><a href="terms.html"><span lang="en">Terms of Use</span><span lang="nl">Gebruiksvoorwaarden</span></a></li><li><a href="support.html">Support</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <div><p><span lang="en">uFlow is in beta. Nutrition and cost figures are estimates for information only and are not medical or financial advice.</span><span lang="nl">uFlow is in beta. Voedings- en kostencijfers zijn schattingen, alleen ter informatie, en geen medisch of financieel advies.</span></p><p><span lang="en">iPhone and TestFlight are trademarks of Apple Inc.</span><span lang="nl">iPhone en TestFlight zijn handelsmerken van Apple Inc.</span></p></div>
+      <p>© <span data-year>2026</span> uFlow. <span lang="en">All rights reserved.</span><span lang="nl">Alle rechten voorbehouden.</span></p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

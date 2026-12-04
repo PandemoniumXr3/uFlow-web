@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-nl="uFlow — Alles rond eten. Eindelijk verbonden.">uFlow — Everything food. Finally connected.</title>
+  <meta name="description" content="uFlow connects recipes, meal planning, groceries, kitchen stock, nutrition and food budget in one iPhone app. Now inviting founding beta testers.">
+  <meta name="theme-color" content="#020a1c">
+  <link rel="canonical" href="https://uflow-ios-app.netlify.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="uFlow">
+  <meta property="og:title" content="uFlow — Everything food. Finally connected.">
+  <meta property="og:description" content="uFlow connects recipes, meal planning, groceries, kitchen stock, nutrition and food budget in one iPhone app. Now inviting founding beta testers.">
+  <meta property="og:url" content="https://uflow-ios-app.netlify.app/">
+  <meta property="og:image" content="https://uflow-ios-app.netlify.app/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" href="geist.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <!-- Show Dutch straight away if it was chosen before (prevents a flash of English) -->
+  <script>try{if(localStorage.getItem("lang")==="nl"||location.search.indexOf("lang=nl")>-1)document.documentElement.classList.add("nl")}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main"><span lang="en">Skip to content</span><span lang="nl">Naar de inhoud</span></a>
+
+<!-- ===================== HEADER ===================== -->
+<header class="header">
+  <div class="container header-bar">
+    <a href="index.html" class="logo" aria-label="uFlow — home"><img src="logo.webp" alt="" width="30" height="30">uFlow</a>
+    <nav class="nav" aria-label="Main"><a href="features.html"><span lang="en">Features</span><span lang="nl">Functies</span></a><a href="index.html#how"><span lang="en">How it works</span><span lang="nl">Hoe het werkt</span></a><a href="about.html"><span lang="en">About</span><span lang="nl">Over</span></a><a href="index.html#faq">FAQ</a></nav>
+    <div class="header-actions">
+      <div class="lang" role="group" aria-label="Language / Taal"><button type="button" data-lang="en" aria-pressed="true">en</button><button type="button" data-lang="nl" aria-pressed="false">nl</button></div>
+      <a class="btn btn-primary" href="beta.html#register"><span lang="en">Join the Beta</span><span lang="nl">Doe mee met de beta</span></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Menu">
+        <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobile-menu">
+    <nav class="container" aria-label="Mobile">
+      <a href="features.html"><span lang="en">Features</span><span lang="nl">Functies</span></a><a href="index.html#how"><span lang="en">How it works</span><span lang="nl">Hoe het werkt</span></a><a href="about.html"><span lang="en">About</span><span lang="nl">Over</span></a><a href="index.html#faq">FAQ</a>
+      <div class="lang" role="group" aria-label="Language / Taal"><button type="button" data-lang="en" aria-pressed="true">en</button><button type="button" data-lang="nl" aria-pressed="false">nl</button></div>
+      <a class="btn btn-primary" href="beta.html#register"><span lang="en">Join the Beta</span><span lang="nl">Doe mee met de beta</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "uFlow", "applicationCategory": "LifestyleApplication", "operatingSystem": "iOS", "description": "uFlow connects recipes, meal planning, groceries, kitchen stock, nutrition and food budget in one iPhone app. Now inviting founding beta testers.", "url": "https://uflow-ios-app.netlify.app"}</script>
+<!-- HERO -->
+<section class="bg-dark hero">
+  <div class="grid-lines"></div>
+  <div class="glow" style="width:720px;height:720px;left:62%;top:30%;transform:translateX(-50%)"></div>
+  <div class="hero-chevron"><svg viewBox="0 0 200 160" aria-hidden="true" fill="none"><defs><linearGradient id="chev" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0160f6"></stop><stop offset="0.45" stop-color="#379dfd"></stop><stop offset="1" stop-color="#93dcfd"></stop></linearGradient></defs><path d="M30 140 L100 20 L170 140" stroke="url(#chev)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+  <div class="container hero-grid">
+    <div>
+      <p class="pill rise"><b>Beta</b>Founding beta · iPhone</p>
+      <h1 class="display rise d1"><span><span lang="en">Everything food.</span><span lang="nl">Alles rond eten.</span></span><span class="text-chevron"><span lang="en">Finally connected.</span><span lang="nl">Eindelijk verbonden.</span></span></h1>
+      <p class="lead rise d2"><span lang="en">Your recipes, groceries, kitchen, nutrition and budget. One system, built around how you actually eat.</span><span lang="nl">Je recepten, boodschappen, keuken, voeding en budget. Eén systeem, gebouwd rond hoe je echt eet.</span></p>
+      <div class="hero-ctas rise d3">
+        <a class="btn btn-primary btn-lg" href="beta.html#register"><span lang="en">Join the Beta</span><span lang="nl">Doe mee met de beta</span> <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        <a class="btn btn-ghost btn-lg" href="features.html"><span lang="en">Explore uFlow</span><span lang="nl">Ontdek uFlow</span></a>
+      </div>
+      <ul class="hero-meta rise d3"><li><span lang="en">Free during beta</span><span lang="nl">Gratis tijdens de beta</span></li><li><span lang="en">No account needed to look around</span><span lang="nl">Geen account nodig om rond te kijken</span></li><li><span lang="en">Made in the Netherlands</span><span lang="nl">Gemaakt in Nederland</span></li></ul>
+    </div>
+    <div class="hero-phones rise d2">
+      <div class="back" aria-hidden="true"><div class="phone "><img src="phone-recipes.webp" width="300" height="627" alt="" loading="lazy"></div></div>
+      <div class="phone "><span class="concept"><span lang="en">Concept preview</span><span lang="nl">Conceptweergave</span></span><img src="phone-today.webp" width="300" height="627" alt="" fetchpriority="high"></div>
+    </div>
+  </div>
+  <p class="container concept-note"><span lang="en">Illustrative design. Final screens may differ.</span><span lang="nl">Illustratief ontwerp. Definitieve schermen kunnen afwijken.</span></p>
+</section>
+
+<!-- PROBLEM -->
+<section class="section bg-paper">
+  <div class="container two-col">
+    <div class="reveal"><div class="max-2xl"><p class="eyebrow"><span lang="en">The problem</span><span lang="nl">Het probleem</span></p><h2 class="headline h2"><span lang="en">Food lives in five apps that never talk to each other.</span><span lang="nl">Eten zit verspreid over vijf apps die elkaar niet kennen.</span></h2><p class="lead"><span lang="en">Recipes in one place. A shopping list in another. Nutrition in a third, spending in a spreadsheet, and what's in the fridge only in your head. You end up copying the same information by hand, and still buy things you already had.</span><span lang="nl">Recepten op de ene plek. Een boodschappenlijst op een andere. Voeding in een derde app, uitgaven in een spreadsheet, en wat er in de koelkast ligt alleen in je hoofd. Je typt dezelfde informatie steeds opnieuw over, en koopt nog steeds dingen die je al had.</span></p></div></div>
+    <div class="reveal">
+      <ol class="ruled app-list"><li><span class="num">01</span><span class="name"><span lang="en">Recipe app</span><span lang="nl">Recepten-app</span></span><span class="note"><span lang="en">doesn't know what you have</span><span lang="nl">weet niet wat je hebt</span></span></li><li><span class="num">02</span><span class="name"><span lang="en">Notes list</span><span lang="nl">Notitielijst</span></span><span class="note"><span lang="en">doesn't know what you cook</span><span lang="nl">weet niet wat je kookt</span></span></li><li><span class="num">03</span><span class="name"><span lang="en">Calorie tracker</span><span lang="nl">Calorieteller</span></span><span class="note"><span lang="en">re-type every meal</span><span lang="nl">elke maaltijd opnieuw typen</span></span></li><li><span class="num">04</span><span class="name">Spreadsheet</span><span class="note"><span lang="en">receipts by hand</span><span lang="nl">bonnetjes met de hand</span></span></li><li><span class="num">05</span><span class="name"><span lang="en">Your memory</span><span lang="nl">Je geheugen</span></span><span class="note"><span lang="en">“do we still have rice?”</span><span lang="nl">“hebben we nog rijst?”</span></span></li></ol>
+      <p class="stat"><span aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span><span lang="en">Same ingredient. Typed five times.</span><span lang="nl">Hetzelfde ingrediënt. Vijf keer getypt.</span></span></p>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUTION -->
+<section class="section bg-white">
+  <div class="container">
+    <div class="reveal"><div class="max-3xl"><p class="eyebrow"><span lang="en">The idea</span><span lang="nl">Het idee</span></p><h2 class="headline h2"><span lang="en">One food system instead of five apps.</span><span lang="nl">Eén eetsysteem in plaats van vijf apps.</span></h2><p class="lead"><span lang="en">In uFlow, a product is entered once. It becomes stock when you buy it, an ingredient when a recipe needs it, a cost when you plan a meal, and nutrition when you eat it. Every part reads from the same data.</span><span lang="nl">In uFlow voer je een product één keer in. Het wordt voorraad als je het koopt, een ingrediënt als een recept het nodig heeft, een kostenpost als je een maaltijd plant, en voeding als je het eet. Elk onderdeel werkt met dezelfde gegevens.</span></p></div></div>
+    <div class="hairline-grid three"><div class="reveal"><span class="num">01</span><h3><span lang="en">Enter once</span><span lang="nl">Eén keer invoeren</span></h3><p><span lang="en">A product carries its price, package size and nutrition everywhere it appears.</span><span lang="nl">Een product neemt prijs, verpakkingsgrootte en voedingswaarde overal mee naartoe.</span></p></div><div class="reveal"><span class="num">02</span><h3><span lang="en">See what you have</span><span lang="nl">Zie wat je hebt</span></h3><p><span lang="en">Recipes show which ingredients are in stock and what you still need.</span><span lang="nl">Recepten laten zien welke ingrediënten op voorraad zijn en wat je nog nodig hebt.</span></p></div><div class="reveal"><span class="num">03</span><h3><span lang="en">Know what food costs</span><span lang="nl">Weet wat eten kost</span></h3><p><span lang="en">Meals get an estimated cost per portion from what you actually paid.</span><span lang="nl">Maaltijden krijgen een geschatte prijs per portie, op basis van wat jij echt betaalde.</span></p></div></div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how" class="section bg-dark">
+  <div class="grid-lines" style="opacity:.6"></div>
+  <div class="container">
+    <div class="reveal"><div class="max-3xl"><p class="eyebrow"><span lang="en">How it works</span><span lang="nl">Hoe het werkt</span></p><h2 class="headline h2"><span lang="en">From shop to plate, one connected loop.</span><span lang="nl">Van winkel tot bord, één verbonden kringloop.</span></h2><p class="lead"><span lang="en">Planning a meal and eating it are separate steps. A plan never changes your stock or your numbers — only a confirmed meal does. So your kitchen always reflects reality, not intentions.</span><span lang="nl">Een maaltijd plannen en hem eten zijn twee aparte stappen. Een planning verandert nooit je voorraad of je cijfers — alleen een bevestigde maaltijd doet dat. Zo laat je keuken altijd de werkelijkheid zien, niet je voornemens.</span></p></div></div>
+    <ol class="steps reveal"><li><span class="step-dot">01</span><div><h3><span lang="en">Groceries</span><span lang="nl">Boodschappen</span></h3><p><span lang="en">Make a list from your plans and what's running low.</span><span lang="nl">Maak een lijst op basis van je planning en wat bijna op is.</span></p></div></li><li><span class="step-dot">02</span><div><h3><span lang="en">Purchases</span><span lang="nl">Aankopen</span></h3><p><span lang="en">Tick off what you bought, at the price you paid.</span><span lang="nl">Vink af wat je kocht, tegen de prijs die je betaalde.</span></p></div></li><li><span class="step-dot">03</span><div><h3><span lang="en">Stock</span><span lang="nl">Voorraad</span></h3><p><span lang="en">Purchases land in your kitchen inventory.</span><span lang="nl">Aankopen komen in je keukenvoorraad terecht.</span></p></div></li><li><span class="step-dot">04</span><div><h3><span lang="en">Recipes</span><span lang="nl">Recepten</span></h3><p><span lang="en">Recipes check your stock for what's available.</span><span lang="nl">Recepten checken je voorraad op wat beschikbaar is.</span></p></div></li><li><span class="step-dot plan">05</span><div><h3><span lang="en">Meal planning</span><span lang="nl">Planning</span></h3><p><span lang="en">Plan meals for the week. Nothing is used yet.</span><span lang="nl">Plan maaltijden voor de week. Er wordt nog niets gebruikt.</span></p></div></li><li><span class="step-dot confirm">06</span><div><h3><span lang="en">Confirmed</span><span lang="nl">Bevestigd</span></h3><p><span lang="en">Confirm what you ate. Stock, cost and nutrition update.</span><span lang="nl">Bevestig wat je at. Voorraad, kosten en voeding worden bijgewerkt.</span></p></div></li></ol>
+    <div class="plan-vs reveal">
+      <div>
+        <p class="eyebrow"><span lang="en">Planned</span><span lang="nl">Gepland</span></p>
+        <p class="big"><span lang="en">Intention. Changes nothing.</span><span lang="nl">Voornemen. Verandert niets.</span></p>
+        <div class="days" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+      </div>
+      <div>
+        <p class="eyebrow"><span lang="en">Confirmed</span><span lang="nl">Bevestigd</span></p>
+        <p class="big"><span lang="en">Reality. Updates stock, cost and nutrition.</span><span lang="nl">Werkelijkheid. Werkt voorraad, kosten en voeding bij.</span></p>
+        <div class="days solid" aria-hidden="true"><span class="on"></span><span class="on"></span><span></span><span></span><span></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features" class="section bg-paper">
+  <div class="container">
+    <div class="index-head">
+      <div class="reveal"><div class="max-2xl"><p class="eyebrow"><span lang="en">Features</span><span lang="nl">Functies</span></p><h2 class="headline h2"><span lang="en">Eight parts. One system.</span><span lang="nl">Acht onderdelen. Eén systeem.</span></h2><p class="lead"><span lang="en">Each part is useful on its own. Together, they remove the manual work between them.</span><span lang="nl">Elk onderdeel is los al handig. Samen halen ze het handwerk ertussen weg.</span></p></div></div>
+      <a class="btn btn-outline reveal" href="features.html"><span lang="en">See all features</span><span lang="nl">Alle functies</span></a>
+    </div>
+    <div class="index-grid">
+      <ol class="ruled"><li class="reveal"><a class="feature-row" href="features.html#today"><span class="num">01</span><span class="name"><span lang="en">Today</span><span lang="nl">Vandaag</span></span><svg class="go" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg><span class="desc"><span><span lang="en">Your food day at a glance.</span><span lang="nl">Je eetdag in één oogopslag.</span></span><span class="badge badge-beta">In beta</span></span></a></li><li class="reveal"><a class="feature-row" href="features.html#recipes"><span class="num">02</span><span class="name"><span lang="en">Recipe Gallery</span><span lang="nl">Receptengalerij</span></span><svg class="go" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg><span class="desc"><span><span lang="en">Your recipes, beautifully kept.</span><span lang="nl">Je recepten, mooi bewaard.</span></span><span class="badge badge-beta">In beta</span></span></a></li><li class="reveal"><a class="feature-row" href="features.html#stock"><span class="num">03</span><span class="name"><span lang="en">Smart Stock</span><span lang="nl">Slimme voorraad</span></span><svg class="go" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg><span class="desc"><span><span lang="en">Know what's in your kitchen.</span><span lang="nl">Weet wat er in je keuken ligt.</span></span><span class="badge badge-beta">In beta</span></span></a></li><li class="reveal"><a class="feature-row" href="features.html#groceries"><span class="num">04</span><span class="name"><span lang="en">Grocery Lists</span><span lang="nl">Boodschappenlijsten</span></span><svg class="go" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg><span class="desc"><span><span lang="en">Lists that write themselves.</span><span lang="nl">Lijsten die zichzelf schrijven.</span></span><span class="badge badge-beta">In beta</span></span></a></li><li class="reveal"><a class="feature-row" href="features.html#nutrition"><span class="num">05</span><span class="name"><span lang="en">Nutrition Mode</span><span lang="nl">Voedingsmodus</span></span><svg class="go" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg><span class="desc"><span><span lang="en">Optional. Transparent. Yours to correct.</span><span lang="nl">Optioneel. Transparant. Zelf aan te passen.</span></span><span class="badge badge-beta">In beta</span></span></a></li><li class="reveal"><a class="feature-row" href="features.html#budget"><span class="num">06</span><span class="name"><span lang="en">Budget Mode</span><span lang="nl">Budgetmodus</span></span><svg class="go" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg><span class="desc"><span><span lang="en">What food really costs.</span><span lang="nl">Wat eten echt kost.</span></span><span class="badge badge-beta">In beta</span></span></a></li><li class="reveal"><a class="feature-row" href="features.html#planning"><span class="num">07</span><span class="name"><span lang="en">Meal Planning</span><span lang="nl">Maaltijdplanning</span></span><svg class="go" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg><span class="desc"><span><span lang="en">Plan without commitment.</span><span lang="nl">Plannen zonder verplichtingen.</span></span><span class="badge badge-beta">In beta</span></span></a></li><li class="reveal"><a class="feature-row" href="features.html#demo"><span class="num">08</span><span class="name"><span lang="en">Demo Mode</span><span lang="nl">Demomodus</span></span><svg class="go" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg><span class="desc"><span><span lang="en">Look around before you commit.</span><span lang="nl">Kijk rond voordat je begint.</span></span><span class="badge badge-beta">In beta</span></span></a></li></ol>
+      <div class="side"><div class="phone "><span class="concept"><span lang="en">Concept preview</span><span lang="nl">Conceptweergave</span></span><img src="phone-stock.webp" width="300" height="627" alt="" loading="lazy"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- RECIPE GALLERY -->
+<section id="recipes" class="section bg-white">
+  <div class="container recipes-grid">
+    <div class="reveal">
+      <span class="badge badge-beta">In beta</span>
+      <div style="margin-top:1.5rem"><div class="max-2xl"><p class="eyebrow"><span lang="en">Recipe Gallery</span><span lang="nl">Receptengalerij</span></p><h2 class="headline h2"><span lang="en">A cookbook that knows your kitchen.</span><span lang="nl">Een kookboek dat je keuken kent.</span></h2><p class="lead"><span lang="en">Photos, ingredients and steps in a collection that feels like yours — and that can tell you what you're able to cook tonight.</span><span lang="nl">Foto's, ingrediënten en stappen in een collectie die als de jouwe voelt — en die je vertelt wat je vanavond kunt maken.</span></p></div></div>
+      <ul class="point-list"><li><span class="num">01</span><span lang="en">Photography first</span><span lang="nl">Fotografie voorop</span></li><li><span class="num">02</span><span lang="en">Ingredients linked to stock</span><span lang="nl">Ingrediënten gekoppeld aan voorraad</span></li><li><span class="num">03</span><span lang="en">Step-by-step preparation</span><span lang="nl">Bereiding stap voor stap</span></li><li><span class="num">04</span><span lang="en">Optional nutrition and cost</span><span lang="nl">Optioneel voeding en kosten</span></li></ul>
+    </div>
+    <article class="card recipe-card reveal">
+      <svg viewBox="0 0 120 90" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><rect width="120" height="90" rx="0" fill="#f3e6d4"></rect><circle cx="60" cy="45" r="33" fill="#fffaf3"></circle><circle cx="60" cy="45" r="33" fill="none" stroke="#000" stroke-opacity="0.05"></circle><circle cx="60" cy="45" r="24" fill="#f2c14e"></circle><path d="M44 40c6-6 12 6 18 0s12 6 16 0M42 48c6-6 12 6 18 0s12 6 18 0" stroke="#e4a92f" stroke-width="2.4" fill="none" stroke-linecap="round"></path><circle cx="52" cy="38" r="4" fill="#d9482b"></circle><circle cx="67" cy="52" r="4.5" fill="#d9482b"></circle><circle cx="70" cy="38" r="3.4" fill="#d9482b"></circle><ellipse cx="58" cy="50" rx="4" ry="2" fill="#4f8a3c" transform="rotate(-30 58 50)"></ellipse><ellipse cx="64" cy="42" rx="3.5" ry="1.8" fill="#4f8a3c" transform="rotate(25 64 42)"></ellipse></svg>
+      <div class="body">
+        <h3><span lang="en">Tomato &amp; basil pasta</span><span lang="nl">Pasta met tomaat &amp; basilicum</span></h3>
+        <p class="meta"><span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="display:inline;vertical-align:-2px;margin-right:4px"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>25 min</span><span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="display:inline;vertical-align:-2px;margin-right:4px"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><span lang="en">2 servings</span><span lang="nl">2 porties</span></span></p>
+        <div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i class="miss"></i></div>
+        <p class="have"><span lang="en">5 of 6 in stock</span><span lang="nl">5 van 6 op voorraad</span></p>
+        <p class="muted" style="font-size:.875rem"><span lang="en">Missing: basil</span><span lang="nl">Ontbreekt: basilicum</span></p>
+      </div>
+    </article>
+    <div class="phone "><span class="concept"><span lang="en">Concept preview</span><span lang="nl">Conceptweergave</span></span><img src="phone-recipes.webp" width="300" height="627" alt="" loading="lazy"></div>
+  </div>
+</section>
+
+<!-- BUDGET MODE -->
+<section id="budget" class="section bg-white">
+  <div class="container">
+    <div class="reveal">
+      <span class="badge badge-beta">In beta</span>
+      <div style="margin-top:1.5rem"><div class="max-3xl"><p class="eyebrow"><span lang="en">Budget Mode</span><span lang="nl">Budgetmodus</span></p><h2 class="headline h2"><span lang="en">Spending and cost are not the same number.</span><span lang="nl">Uitgaven en kosten zijn niet hetzelfde getal.</span></h2><p class="lead"><span lang="en">Most apps blur them together. uFlow keeps four figures apart, so you always know what you're looking at.</span><span lang="nl">De meeste apps gooien ze op één hoop. uFlow houdt vier bedragen uit elkaar, zodat je altijd weet waar je naar kijkt.</span></p></div></div>
+    </div>
+    <div class="budget-grid">
+      <div class="reveal">
+        <dl class="hairline-grid kinds"><div class="k1"><dt><span lang="en">Actual spending</span><span lang="nl">Werkelijke uitgaven</span></dt><dd><span lang="en">What you paid at the till. Real money, from your purchases.</span><span lang="nl">Wat je aan de kassa betaalde. Echt geld, uit je aankopen.</span></dd></div><div class="k2"><dt><span lang="en">Estimated meal cost</span><span lang="nl">Geschatte maaltijdkosten</span></dt><dd><span lang="en">What a meal costs, based on the ingredients it uses.</span><span lang="nl">Wat een maaltijd kost, op basis van de ingrediënten die hij gebruikt.</span></dd></div><div class="k3"><dt><span lang="en">Ingredient cost</span><span lang="nl">Ingrediëntkosten</span></dt><dd><span lang="en">The share of a package a recipe uses, priced from your purchase.</span><span lang="nl">Het deel van een verpakking dat een recept gebruikt, geprijsd vanuit je aankoop.</span></dd></div><div class="k4"><dt><span lang="en">Extra shopping</span><span lang="nl">Extra boodschappen</span></dt><dd><span lang="en">What you still need to buy to cook what you planned.</span><span lang="nl">Wat je nog moet kopen om te koken wat je gepland hebt.</span></dd></div></dl>
+        <p class="muted" style="margin-top:1.5rem;font-size:.875rem"><span lang="en">uFlow shows you the numbers. It doesn't promise you'll save money.</span><span lang="nl">uFlow laat je de cijfers zien. Het belooft niet dat je geld bespaart.</span></p>
+      </div>
+      <figure class="example reveal">
+        <div class="glow"></div>
+        <figcaption class="example-head"><span class="eyebrow"><span lang="en">Example</span><span lang="nl">Voorbeeld</span></span><span class="product">Granola, 500 g</span></figcaption>
+        <div class="sum">
+          <div><small><span lang="en">Paid</span><span lang="nl">Betaald</span></small><strong><span lang="en">€3.00</span><span lang="nl">€ 3,00</span></strong></div>
+          <span class="op" aria-hidden="true">÷</span>
+          <div><small><span lang="en">Portions in recipe</span><span lang="nl">Porties in recept</span></small><strong>2</strong></div>
+          <span class="op" aria-hidden="true">=</span>
+          <div class="sum-result"><small><span lang="en">Ingredient cost per portion</span><span lang="nl">Ingrediëntkosten per portie</span></small><strong><span lang="en">€1.50</span><span lang="nl">€ 1,50</span></strong></div>
+        </div>
+        <div class="split-bar" aria-hidden="true"><i></i><i></i></div>
+        <p class="note"><span lang="en">Illustrative example. Estimates depend on the prices and portions you enter.</span><span lang="nl">Illustratief voorbeeld. Schattingen hangen af van de prijzen en porties die je invoert.</span></p>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- NUTRITION MODE -->
+<section id="nutrition" class="section bg-paper">
+  <div class="container nutri-grid">
+    <div class="nutri-visual">
+      <div class="phone "><span class="concept"><span lang="en">Concept preview</span><span lang="nl">Conceptweergave</span></span><img src="phone-nutrition.webp" width="300" height="627" alt="" loading="lazy"></div>
+      <article class="card nutri-card reveal">
+        <header><svg viewBox="0 0 120 90" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><rect width="120" height="90" rx="14" fill="#ece4d8"></rect><circle cx="60" cy="45" r="33" fill="#fffdf8"></circle><circle cx="60" cy="45" r="33" fill="none" stroke="#000" stroke-opacity="0.05"></circle><circle cx="60" cy="45" r="24" fill="#e8d3b0"></circle><circle cx="54" cy="40" r="3" fill="#6b2d5c"></circle><circle cx="59" cy="37" r="3" fill="#6b2d5c"></circle><circle cx="66" cy="47" r="3.6" fill="#c43c4c"></circle><circle cx="70" cy="42" r="3" fill="#c43c4c"></circle><circle cx="52" cy="51" r="2.6" fill="#6b2d5c"></circle><path d="M48 46h8M62 54h7" stroke="#cfae7d" stroke-width="2" stroke-linecap="round"></path></svg><div><h3>Overnight oats</h3><p class="muted" style="font-size:.875rem"><span lang="en">1 portion</span><span lang="nl">1 portie</span></p></div></header>
+        <dl><div><dt><span lang="en">Energy</span><span lang="nl">Energie</span></dt><dd>412 kcal</dd></div><div><dt><span lang="en">Protein</span><span lang="nl">Eiwit</span></dt><dd class=edited>✎ 16 g</dd></div><div><dt><span lang="en">Carbohydrates</span><span lang="nl">Koolhydraten</span></dt><dd>58 g</dd></div><div><dt><span lang="en">Fat</span><span lang="nl">Vet</span></dt><dd>12 g</dd></div></dl>
+        <p class="source"><span lang="en">Source: product labels · 1 value edited by you</span><span lang="nl">Bron: productetiketten · 1 waarde door jou aangepast</span></p>
+      </article>
+    </div>
+    <div class="reveal">
+      <span class="badge badge-beta">In beta</span>
+      <div style="margin-top:1.5rem"><div class=""><p class="eyebrow"><span lang="en">Nutrition Mode</span><span lang="nl">Voedingsmodus</span></p><h2 class="headline h2"><span lang="en">Information, not instructions.</span><span lang="nl">Informatie, geen instructies.</span></h2><p class="lead"><span lang="en">Nutrition in uFlow is optional and transparent. You see where every number comes from, and you can correct it.</span><span lang="nl">Voeding in uFlow is optioneel en transparant. Je ziet waar elk getal vandaan komt, en je kunt het aanpassen.</span></p></div></div>
+      <dl class="points-2"><div><dt><span lang="en">Optional</span><span lang="nl">Optioneel</span></dt><dd><span lang="en">Rather not see numbers? Switch Nutrition Mode off completely.</span><span lang="nl">Liever geen getallen zien? Zet de voedingsmodus helemaal uit.</span></dd></div><div><dt><span lang="en">Per meal and per day</span><span lang="nl">Per maaltijd en per dag</span></dt><dd><span lang="en">See a single portion or the whole day, nothing more.</span><span lang="nl">Bekijk één portie of de hele dag, meer niet.</span></dd></div><div><dt><span lang="en">Traceable</span><span lang="nl">Herleidbaar</span></dt><dd><span lang="en">Each value shows its source: a product label, your entry, or an estimate.</span><span lang="nl">Elke waarde toont de bron: een etiket, jouw invoer of een schatting.</span></dd></div><div><dt><span lang="en">Correctable</span><span lang="nl">Aanpasbaar</span></dt><dd><span lang="en">Labels differ. Edit any value and uFlow uses yours.</span><span lang="nl">Etiketten verschillen. Pas een waarde aan en uFlow gebruikt die van jou.</span></dd></div></dl>
+      <p class="disclaimer"><span lang="en">Estimates for information only. uFlow is not a medical app and doesn't give medical or dietary advice.</span><span lang="nl">Schattingen, alleen ter informatie. uFlow is geen medische app en geeft geen medisch of dieetadvies.</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- FOUNDING BETA -->
+<section id="beta" class="section bg-dark">
+  <div class="glow" style="width:60rem;height:24rem;left:50%;bottom:-10rem;transform:translateX(-50%);filter:blur(120px);background:rgb(1 96 246/.2)"></div>
+  <div class="container beta-grid">
+    <div class="reveal"><div class=""><p class="eyebrow">Founding beta</p><h2 class="headline h2"><span lang="en">Help build uFlow.</span><span lang="nl">Bouw mee aan uFlow.</span></h2><p class="lead"><span lang="en">We're inviting a small group of founding testers to use uFlow on iPhone through Apple TestFlight. You get early access. We get honest feedback.</span><span lang="nl">We nodigen een kleine groep founding testers uit om uFlow op iPhone te gebruiken via Apple TestFlight. Jij krijgt vroege toegang. Wij krijgen eerlijke feedback.</span></p></div><a class="btn btn-primary btn-lg" style="margin-top:2.5rem" href="beta.html#register"><span lang="en">Apply as founding tester</span><span lang="nl">Aanmelden als founding tester</span> <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></div>
+    <div class="reveal">
+      <dl class="hairline-grid beta-points"><div><dt><span lang="en">Free during the beta</span><span lang="nl">Gratis tijdens de beta</span></dt><dd><span lang="en">No payment, no card details.</span><span lang="nl">Geen betaling, geen kaartgegevens.</span></dd></div><div><dt><span lang="en">Early access</span><span lang="nl">Vroege toegang</span></dt><dd><span lang="en">Use uFlow before it's public.</span><span lang="nl">Gebruik uFlow voordat het openbaar is.</span></dd></div><div><dt><span lang="en">Real influence</span><span lang="nl">Echte invloed</span></dt><dd><span lang="en">Your feedback decides what gets built and fixed.</span><span lang="nl">Jouw feedback bepaalt wat er gebouwd en gerepareerd wordt.</span></dd></div><div><dt><span lang="en">Honesty welcome</span><span lang="nl">Eerlijkheid gewenst</span></dt><dd><span lang="en">Tell us what's confusing or broken. That's the point.</span><span lang="nl">Vertel ons wat onduidelijk of kapot is. Daar gaat het om.</span></dd></div><div><dt><span lang="en">Things will change</span><span lang="nl">Dingen veranderen</span></dt><dd><span lang="en">Features may move, change or disappear during the beta.</span><span lang="nl">Functies kunnen tijdens de beta verschuiven, veranderen of verdwijnen.</span></dd></div><div><dt><span lang="en">iPhone first</span><span lang="nl">Eerst iPhone</span></dt><dd><span lang="en">The beta runs on iPhone through TestFlight.</span><span lang="nl">De beta draait op iPhone via TestFlight.</span></dd></div></dl>
+      <p class="fine"><span lang="en">Beta access is free for the duration of the beta. It does not include free access after public launch.</span><span lang="nl">Betatoegang is gratis zolang de beta loopt. Het geeft geen gratis toegang na de publieke lancering.</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ROADMAP -->
+<section id="roadmap" class="section bg-white">
+  <div class="container">
+    <div class="reveal"><div class="max-2xl"><p class="eyebrow">Roadmap</p><h2 class="headline h2"><span lang="en">What's coming next.</span><span lang="nl">Wat hierna komt.</span></h2><p class="lead"><span lang="en">None of these are in the beta yet. We show them so you know the direction — not as promises with dates.</span><span lang="nl">Geen van deze functies zit al in de beta. We laten ze zien zodat je de richting kent — niet als beloftes met data.</span></p></div></div>
+    <ol class="ruled roadmap"><li class="reveal"><span class="num">01</span><div><div class="top"><h3><span lang="en">Barcode scanning</span><span lang="nl">Barcode scannen</span></h3><span class="badge badge-planned"><span lang="en">Planned</span><span lang="nl">Gepland</span></span></div><p><span lang="en">Add products by scanning, with details from a product database.</span><span lang="nl">Voeg producten toe door te scannen, met gegevens uit een productdatabase.</span></p></div></li><li class="reveal"><span class="num">02</span><div><div class="top"><h3><span lang="en">Accounts &amp; sync</span><span lang="nl">Accounts &amp; synchronisatie</span></h3><span class="badge badge-planned"><span lang="en">Planned</span><span lang="nl">Gepland</span></span></div><p><span lang="en">Optional cloud account to use uFlow across devices.</span><span lang="nl">Optioneel cloudaccount om uFlow op meerdere apparaten te gebruiken.</span></p></div></li><li class="reveal"><span class="num">03</span><div><div class="top"><h3><span lang="en">Food photo recognition</span><span lang="nl">Foto-herkenning</span></h3><span class="badge badge-planned"><span lang="en">Planned</span><span lang="nl">Gepland</span></span></div><p><span lang="en">Recognise products from a photo to speed up entry.</span><span lang="nl">Herken producten vanaf een foto om sneller in te voeren.</span></p></div></li><li class="reveal"><span class="num">04</span><div><div class="top"><h3><span lang="en">Receipt scanning</span><span lang="nl">Bonnetjes scannen</span></h3><span class="badge badge-planned"><span lang="en">Planned</span><span lang="nl">Gepland</span></span></div><p><span lang="en">Turn a receipt into logged purchases.</span><span lang="nl">Zet een kassabon om in geregistreerde aankopen.</span></p></div></li><li class="reveal"><span class="num">05</span><div><div class="top"><h3><span lang="en">Smarter organisation</span><span lang="nl">Slimmer organiseren</span></h3><span class="badge badge-planned"><span lang="en">Planned</span><span lang="nl">Gepland</span></span></div><p><span lang="en">Automatic grouping and suggestions for your kitchen.</span><span lang="nl">Automatisch groeperen en suggesties voor je keuken.</span></p></div></li><li class="reveal"><span class="num">06</span><div><div class="top"><h3><span lang="en">Optional assistant</span><span lang="nl">Optionele assistent</span></h3><span class="badge badge-planned"><span lang="en">Planned</span><span lang="nl">Gepland</span></span></div><p><span lang="en">Ask questions about your food data, only if you want it.</span><span lang="nl">Stel vragen over je eetgegevens, alleen als je dat wilt.</span></p></div></li></ol>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="section bg-paper">
+  <div class="container faq-grid">
+    <div class="reveal"><div class="max-2xl"><p class="eyebrow">FAQ</p><h2 class="headline h2"><span lang="en">Questions, answered.</span><span lang="nl">Vragen, beantwoord.</span></h2></div></div>
+    <div class="faq ruled reveal"><details><summary><span lang="en">What is uFlow?</span><span lang="nl">Wat is uFlow?</span></summary><p><span lang="en">uFlow is an iPhone app that connects recipes, meal planning, grocery lists, kitchen stock, nutrition and food budget. Instead of keeping that information in separate apps, everything works from the same data.</span><span lang="nl">uFlow is een iPhone-app die recepten, maaltijdplanning, boodschappenlijsten, keukenvoorraad, voeding en eetbudget met elkaar verbindt. In plaats van die informatie in losse apps bij te houden, werkt alles met dezelfde gegevens.</span></p></details><details><summary><span lang="en">Who is uFlow designed for?</span><span lang="nl">Voor wie is uFlow bedoeld?</span></summary><p><span lang="en">People who cook at home and want less admin around it — students, couples, families, anyone who's tired of buying things they already have or wondering what's for dinner.</span><span lang="nl">Voor mensen die thuis koken en minder gedoe eromheen willen — studenten, stellen, gezinnen, iedereen die het zat is om dingen te kopen die er al zijn of zich af te vragen wat er gegeten wordt.</span></p></details><details><summary><span lang="en">How does TestFlight work?</span><span lang="nl">Hoe werkt TestFlight?</span></summary><p><span lang="en">TestFlight is Apple's official app for testing apps before release. Once you're accepted, you receive an invite link. Install TestFlight from the App Store, open the link, and install uFlow. Beta builds expire after 90 days and are replaced by newer versions.</span><span lang="nl">TestFlight is de officiële app van Apple om apps te testen vóór de release. Als je wordt toegelaten, krijg je een uitnodigingslink. Installeer TestFlight uit de App Store, open de link en installeer uFlow. Betaversies verlopen na 90 dagen en worden vervangen door nieuwere versies.</span></p></details><details><summary><span lang="en">Is the beta free?</span><span lang="nl">Is de beta gratis?</span></summary><p><span lang="en">Yes. The beta is free for as long as it runs. Pricing after public launch hasn't been decided, and beta access doesn't include free access later.</span><span lang="nl">Ja. De beta is gratis zolang hij loopt. De prijs na de publieke lancering is nog niet bepaald, en betatoegang geeft geen gratis toegang daarna.</span></p></details><details><summary><span lang="en">Is nutrition tracking optional?</span><span lang="nl">Is voeding bijhouden optioneel?</span></summary><p><span lang="en">Yes. Nutrition Mode can be switched off completely. uFlow works fully without it.</span><span lang="nl">Ja. De voedingsmodus kan helemaal uit. uFlow werkt volledig zonder.</span></p></details><details><summary><span lang="en">Can I manage my grocery budget?</span><span lang="nl">Kan ik mijn boodschappenbudget beheren?</span></summary><p><span lang="en">Yes. Budget Mode shows what you actually spent and, separately, estimated costs for meals and ingredients based on your purchases.</span><span lang="nl">Ja. De budgetmodus toont wat je echt hebt uitgegeven en, apart daarvan, geschatte kosten voor maaltijden en ingrediënten op basis van je aankopen.</span></p></details><details><summary><span lang="en">Can I use uFlow offline?</span><span lang="nl">Kan ik uFlow offline gebruiken?</span></summary><p><span lang="en">In the current beta, uFlow stores your data on your iPhone, so the core features work without an internet connection. Features that look up product information online need a connection.</span><span lang="nl">In de huidige beta slaat uFlow je gegevens op je iPhone op, dus de kernfuncties werken zonder internet. Functies die online productinformatie opzoeken hebben wel verbinding nodig.</span></p></details><details><summary><span lang="en">What happens to my data?</span><span lang="nl">Wat gebeurt er met mijn gegevens?</span></summary><p><span lang="en">In the current beta your food data is stored on your device. There is no uFlow account yet. Read the Privacy Policy for the full details, including what this website collects when you apply.</span><span lang="nl">In de huidige beta worden je eetgegevens op je apparaat opgeslagen. Er is nog geen uFlow-account. Lees het privacybeleid voor alle details, ook over wat deze website verzamelt als je je aanmeldt.</span></p></details><details><summary><span lang="en">When will uFlow launch publicly?</span><span lang="nl">Wanneer komt uFlow publiek uit?</span></summary><p><span lang="en">There's no public date yet. We'd rather launch when it's right than on a deadline. Founding testers hear first.</span><span lang="nl">Er is nog geen publieke datum. We lanceren liever als het goed is dan op een deadline. Founding testers horen het als eerste.</span></p></details><details><summary><span lang="en">Will Android be supported?</span><span lang="nl">Komt er een Android-versie?</span></summary><p><span lang="en">uFlow starts on iPhone. Android isn't planned for the beta, and we don't have a date for it.</span><span lang="nl">uFlow begint op iPhone. Android staat niet gepland voor de beta, en we hebben er nog geen datum voor.</span></p></details></div>
+  </div>
+</section>
+
+<!-- FINAL CALL TO ACTION -->
+<section class="bg-paper" style="padding-bottom:6rem">
+  <div class="container">
+    <div class="cta-box reveal">
+      <div class="cta-chevron blur"><svg viewBox="0 0 200 160" aria-hidden="true" fill="none"><defs><linearGradient id="chev2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0160f6"></stop><stop offset="0.45" stop-color="#379dfd"></stop><stop offset="1" stop-color="#93dcfd"></stop></linearGradient></defs><path d="M30 140 L100 20 L170 140" stroke="url(#chev2)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+      <div class="cta-chevron"><svg viewBox="0 0 200 160" aria-hidden="true" fill="none"><defs><linearGradient id="chev3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0160f6"></stop><stop offset="0.45" stop-color="#379dfd"></stop><stop offset="1" stop-color="#93dcfd"></stop></linearGradient></defs><path d="M30 140 L100 20 L170 140" stroke="url(#chev3)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+      <h2 class="display"><span lang="en">Join the future of food management.</span><span lang="nl">Doe mee aan de toekomst van eten organiseren.</span></h2>
+      <p><span lang="en">A small group of founding testers. Free during the beta. Your feedback shapes what uFlow becomes.</span><span lang="nl">Een kleine groep founding testers. Gratis tijdens de beta. Jouw feedback bepaalt wat uFlow wordt.</span></p>
+      <div class="row">
+        <a class="btn btn-primary btn-lg" href="beta.html#register"><span lang="en">Join the Beta</span><span lang="nl">Doe mee met de beta</span> <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        <small><span lang="en">iPhone first · TestFlight</span><span lang="nl">Eerst iPhone · TestFlight</span></small>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="logo"><img src="logo.webp" alt="" width="30" height="30">uFlow</a>
+        <p class="tagline"><span lang="en">One app. Everything food.</span><span lang="nl">Eén app. Alles rond eten.</span></p>
+        <div class="lang" role="group" aria-label="Language / Taal"><button type="button" data-lang="en" aria-pressed="true">en</button><button type="button" data-lang="nl" aria-pressed="false">nl</button></div>
+      </div>
+      <div><h2>Product</h2><ul><li><a href="features.html"><span lang="en">Features</span><span lang="nl">Functies</span></a></li><li><a href="index.html#how"><span lang="en">How it works</span><span lang="nl">Hoe het werkt</span></a></li><li><a href="beta.html#register"><span lang="en">Join the Beta</span><span lang="nl">Doe mee met de beta</span></a></li><li><a href="beta.html"><span lang="en">Beta information</span><span lang="nl">Beta-informatie</span></a></li><li><a href="index.html#faq">FAQ</a></li></ul></div><div><h2><span lang="en">Company</span><span lang="nl">Over</span></h2><ul><li><a href="about.html"><span lang="en">About</span><span lang="nl">Over</span></a></li><li><a href="support.html">Contact</a></li></ul></div><div><h2><span lang="en">Legal</span><span lang="nl">Juridisch</span></h2><ul><li><a href="privacy.html"><span lang="en">Privacy Policy</span><span lang="nl">Privacybeleid</span></a></li><li><a href="terms.html"><span lang="en">Terms of Use</span><span lang="nl">Gebruiksvoorwaarden</span></a></li><li><a href="support.html">Support</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <div><p><span lang="en">uFlow is in beta. Nutrition and cost figures are estimates for information only and are not medical or financial advice.</span><span lang="nl">uFlow is in beta. Voedings- en kostencijfers zijn schattingen, alleen ter informatie, en geen medisch of financieel advies.</span></p><p><span lang="en">iPhone and TestFlight are trademarks of Apple Inc.</span><span lang="nl">iPhone en TestFlight zijn handelsmerken van Apple Inc.</span></p></div>
+      <p>© <span data-year>2026</span> uFlow. <span lang="en">All rights reserved.</span><span lang="nl">Alle rechten voorbehouden.</span></p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

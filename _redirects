@@ -1,0 +1,3 @@
+# Old Dutch links keep working
+/nl     /?lang=nl        301
+/nl/*   /:splat?lang=nl  301
