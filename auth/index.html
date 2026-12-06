@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>uFlow account</title>
+<!--
+  The page that the links in uFlow's account emails open (confirm your email address, choose a new password).
+  Supabase puts a short-lived token in the part of the address after "#". It is read here, used once and removed from
+  the address bar; it is never stored and never sent anywhere except to the project's own auth server.
+  PUBLIC values only (config.js): the project URL and the public key. Add this page's address to
+  Authentication > URL Configuration > Redirect URLs in the Supabase dashboard (docs/SUPABASE_SETUP.md).
+-->
+<style>
+  :root { --bg:#f5f8fd; --card:#fff; --ink:#0f1a30; --muted:#51607a; --line:#d8e1f0; --accent:#2f6bf2; --ok:#17803d; --bad:#b3261e; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0b1324; --card:#16243f; --ink:#eef3ff; --muted:#9db0d3; --line:#2a3b5e; --accent:#6f9bff; --ok:#5fd08a; --bad:#ff8a80; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 28rem; margin: 0 auto; padding: 2.5rem 1rem 4rem; }
+  h1 { font-size: 1.6rem; margin: 0 0 .5rem; }
+  p { color: var(--muted); margin: 0 0 1.25rem; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:1.25rem; display:grid; gap:.9rem; }
+  label { display:grid; gap:.3rem; font-weight:600; font-size:.9rem; }
+  input { font:inherit; padding:.7rem .8rem; border-radius:10px; border:1px solid var(--line); background:var(--bg); color:var(--ink); min-height:44px; }
+  button { font:inherit; font-weight:600; min-height:48px; border:0; border-radius:12px; background:var(--accent); color:#fff; cursor:pointer; }
+  button:disabled { opacity:.5; cursor:default; }
+  #msg { min-height:1.4em; font-weight:600; } #msg.ok { color:var(--ok); } #msg.bad { color:var(--bad); }
+  nav { display:flex; gap:.75rem; justify-content:flex-end; margin-bottom:1rem; font-size:.9rem; }
+  nav a { color:var(--accent); cursor:pointer; }
+  [hidden] { display:none !important; }
+</style>
+</head>
+<body>
+<main>
+  <nav><a id="to-nl" role="button">Nederlands</a><a id="to-en" role="button">English</a></nav>
+  <h1 id="title">uFlow</h1>
+  <p id="lead"></p>
+  <form id="reset" class="card" hidden novalidate>
+    <label><span data-i18n="newpw">New password</span><input id="pw1" type="password" autocomplete="new-password" minlength="8"></label>
+    <label><span data-i18n="repeat">Repeat new password</span><input id="pw2" type="password" autocomplete="new-password" minlength="8"></label>
+    <button id="save" type="submit" data-i18n="save">Save new password</button>
+  </form>
+  <div id="msg" role="status" aria-live="polite"></div>
+</main>
+<script src="config.js"></script>
+<script>
+(function () {
+  var TEXT = {
+    en: { confirmedTitle:'Email confirmed', confirmedLead:'Your address is confirmed. Open uFlow and sign in.', resetTitle:'Choose a new password', resetLead:'Use at least 8 characters.', newpw:'New password', repeat:'Repeat new password', save:'Save new password',
+      doneTitle:'Password changed', doneLead:'Open uFlow and sign in with your new password.', expiredTitle:'This link no longer works', expiredLead:'It may have expired or been used already. In uFlow, tap "Forgot password?" to get a new link.', plainTitle:'uFlow account', plainLead:'Open the link from your email on this device.',
+      short:'Use at least 8 characters.', mismatch:'The two passwords are not the same.', weak:'That password is too easy to guess. Choose another one.', same:'Choose a password you have not used before.', network:'Could not reach the server. Please try again.', off:'This page is not connected yet.' },
+    nl: { confirmedTitle:'E-mailadres bevestigd', confirmedLead:'Je adres is bevestigd. Open uFlow en log in.', resetTitle:'Kies een nieuw wachtwoord', resetLead:'Gebruik minstens 8 tekens.', newpw:'Nieuw wachtwoord', repeat:'Herhaal nieuw wachtwoord', save:'Nieuw wachtwoord opslaan',
+      doneTitle:'Wachtwoord gewijzigd', doneLead:'Open uFlow en log in met je nieuwe wachtwoord.', expiredTitle:'Deze link werkt niet meer', expiredLead:'Hij is mogelijk verlopen of al gebruikt. Tik in uFlow op "Wachtwoord vergeten?" voor een nieuwe link.', plainTitle:'uFlow-account', plainLead:'Open de link uit je e-mail op dit apparaat.',
+      short:'Gebruik minstens 8 tekens.', mismatch:'De twee wachtwoorden zijn niet hetzelfde.', weak:'Dat wachtwoord is te makkelijk te raden. Kies een ander.', same:'Kies een wachtwoord dat je nog niet eerder gebruikte.', network:'De server is niet bereikbaar. Probeer het opnieuw.', off:'Deze pagina is nog niet gekoppeld.' }
+  };
+  var lang = (localStorage.getItem('uflow-lang') || (navigator.language || 'nl').slice(0, 2)) === 'en' ? 'en' : 'nl';
+  var $ = function (id) { return document.getElementById(id); };
+  var cfg = window.UFLOW_CLOUD || {};
+
+  // Read the token once, keep it only in this variable, and remove it from the address bar and history.
+  var params = new URLSearchParams(location.hash.replace(/^#/, ''));
+  var token = params.get('access_token');
+  var kind = params.get('type');
+  var failed = !!params.get('error') || !!params.get('error_code');
+  if (location.hash) history.replaceState(null, '', location.pathname);
+
+  var state = failed ? 'expired' : (token && kind === 'recovery') ? 'reset' : (token && kind) ? 'confirmed' : 'plain';
+  var done = false;
+  function say(key, cls) { $('msg').textContent = key ? TEXT[lang][key] : ''; $('msg').className = cls || ''; }
+  function render() {
+    var t = TEXT[lang], view = done ? 'done' : state;
+    document.documentElement.lang = lang;
+    var titles = { confirmed:[t.confirmedTitle, t.confirmedLead], reset:[t.resetTitle, t.resetLead], done:[t.doneTitle, t.doneLead], expired:[t.expiredTitle, t.expiredLead], plain:[t.plainTitle, t.plainLead] };
+    $('title').textContent = titles[view][0]; $('lead').textContent = titles[view][1];
+    document.title = titles[view][0] + ' · uFlow';
+    $('reset').hidden = view !== 'reset';
+    document.querySelectorAll('[data-i18n]').forEach(function (el) { el.textContent = t[el.getAttribute('data-i18n')]; });
+  }
+  $('to-en').onclick = function () { lang = 'en'; localStorage.setItem('uflow-lang', 'en'); render(); };
+  $('to-nl').onclick = function () { lang = 'nl'; localStorage.setItem('uflow-lang', 'nl'); render(); };
+
+  $('reset').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var a = $('pw1').value, b = $('pw2').value;
+    if (a.length < 8) return say('short', 'bad');
+    if (a !== b) return say('mismatch', 'bad');
+    if (!cfg.url || !cfg.anonKey) return say('off', 'bad');
+    $('save').disabled = true; say('');
+    fetch(cfg.url.replace(/\/+$/, '') + '/auth/v1/user', {
+      method: 'PUT',
+      headers: { apikey: cfg.anonKey, Authorization: 'Bearer ' + token, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ password: a })
+    }).then(function (r) {
+      if (r.ok) { token = null; done = true; $('pw1').value = ''; $('pw2').value = ''; say(''); render(); return; }
+      return r.json().then(function (j) { return j; }, function () { return {}; }).then(function (j) {
+        var code = String(j.error_code || j.code || '');
+        if (r.status === 401 || r.status === 403) { say(''); state = 'expired'; token = null; render(); $('save').disabled = false; return; }
+        say(code === 'weak_password' ? 'weak' : code === 'same_password' ? 'same' : 'network', 'bad');
+        $('save').disabled = false;
+      });
+    }).catch(function () { say('network', 'bad'); $('save').disabled = false; });
+  });
+  render();
+})();
+</script>
+</body>
+</html>
