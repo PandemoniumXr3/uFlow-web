@@ -2,7 +2,7 @@
    uFlow — script.js
    1. Language (English / Dutch)
    2. Header + mobile menu
-   3. Beta form (sends to email via FormSubmit)
+   3. Beta form (saved to the uFlow Supabase database)
    ========================================================================== */
 
 /* 1. LANGUAGE --------------------------------------------------------------
