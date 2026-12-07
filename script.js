@@ -65,11 +65,16 @@ document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeMenu(
 document.querySelectorAll("[data-year]").forEach((el) => { el.textContent = new Date().getFullYear(); });
 
 /* 3. BETA FORM --------------------------------------------------------------
-   Every registration is emailed to MY_EMAIL (below)
-   through FormSubmit (formsubmit.co). The success message only shows after
-   FormSubmit confirms it was sent. */
+   Every registration is saved in the uFlow Supabase database through the
+   public function register_beta_form (row-level security: this page can only
+   ADD a registration, it can never read one). The success message only shows
+   after the database answers "ok", which it does only after the row is saved.
+   The URL and key below are PUBLIC values by design. */
 
-const MY_EMAIL = "mxramirez@pm.me"; // ← PUT YOUR WORK EMAIL HERE
+const BETA_API = {
+  url: "https://tljjfntrvzawptrhyyvn.supabase.co",
+  key: "sb_publishable_7A9JwygeKBsbJAAmOZAg2A_kdVqOW4J",
+};
 
 const form = document.querySelector("#beta-form");
 
@@ -143,33 +148,33 @@ if (form) {
 
     if (!navigator.onLine) return showAlert("offline");
 
-    const features = [...form.querySelectorAll("input[name=feature]:checked")].map((c) => c.value).join(", ");
+    const features = [...form.querySelectorAll("input[name=feature]:checked")].map((c) => c.value);
     const nl = document.documentElement.classList.contains("nl");
+    const phone = form.querySelector("input[name=platform]:checked").value;
     const data = {
-      _subject: "New uFlow beta registration: " + form.elements.firstName.value.trim(),
-      _template: "table",
-      _honey: form.elements["bot-field"].value,
-      "First name": form.elements.firstName.value.trim(),
-      Email: email,
-      Phone: form.querySelector("input[name=platform]:checked").value,
-      Features: features || "-",
-      "Current app": form.elements.currentApp.value.trim() || "-",
-      "Wants help with": form.elements.goal.value.trim() || "-",
-      Language: nl ? "nl" : "en",
-      Source: form.elements.source.value,
-      Consent: "yes — privacy policy + beta emails",
-      _replyto: email,
+      email,
+      name: form.elements.firstName.value.trim(),
+      platform: phone === "iphone" ? "ios" : phone === "android" ? "android" : "other",
+      features,
+      current_app: form.elements.currentApp.value.trim(),
+      goal: form.elements.goal.value.trim(),
+      language: nl ? "nl" : "en",
+      source: form.elements.source.value === "app" ? "app" : "site",
+      consent: true,
+      honeypot: form.elements["bot-field"].value,
     };
 
     submit.setAttribute("aria-busy", "true");
     try {
-      const res = await fetch("https://formsubmit.co/ajax/" + MY_EMAIL, {
+      const res = await fetch(BETA_API.url + "/rest/v1/rpc/register_beta_form", {
         method: "POST",
-        headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify(data),
+        headers: { "Content-Type": "application/json", apikey: BETA_API.key, Authorization: "Bearer " + BETA_API.key },
+        body: JSON.stringify({ payload: data }),
       });
-      const json = await res.json().catch(() => ({}));
-      if (!res.ok || String(json.success) !== "true") throw new Error(json.message || String(res.status));
+      const answer = await res.json().catch(() => null);
+      if (!res.ok) throw new Error(String(res.status));
+      if (answer === "invalid_email") { showError("email", true); form.elements.email.focus(); return; }
+      if (answer !== "ok") throw new Error(String(answer));
       try { localStorage.setItem("uflow-beta", JSON.stringify([...done, email])); } catch (e) {}
       showResult("success");
     } catch (err) {
