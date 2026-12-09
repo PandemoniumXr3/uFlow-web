@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>uFlow email preferences</title>
+<!--
+  Opened from the link at the bottom of uFlow beta updates. Nothing changes when the page opens (mail scanners open links);
+  the person presses a button, which calls the public database function beta_set_unsubscribed with the private token from the link.
+  PUBLIC values only: project URL and public key.
+-->
+<style>
+  :root { --bg:#f5f8fd; --card:#fff; --ink:#0f1a30; --muted:#51607a; --line:#d8e1f0; --accent:#2f6bf2; --ok:#17803d; --bad:#b3261e; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0b1324; --card:#16243f; --ink:#eef3ff; --muted:#9db0d3; --line:#2a3b5e; --accent:#6f9bff; --ok:#5fd08a; --bad:#ff8a80; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 28rem; margin: 0 auto; padding: 2.5rem 1rem 4rem; }
+  h1 { font-size: 1.6rem; margin: 0 0 .5rem; }
+  p { color: var(--muted); margin: 0 0 1.25rem; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:1.25rem; display:grid; gap:.9rem; }
+  button { font:inherit; font-weight:600; min-height:48px; border:0; border-radius:12px; background:var(--accent); color:#fff; cursor:pointer; }
+  button.ghost { background:transparent; color:var(--accent); border:1px solid var(--line); }
+  button:disabled { opacity:.5; cursor:default; }
+  #msg { min-height:1.4em; font-weight:600; } #msg.ok { color:var(--ok); } #msg.bad { color:var(--bad); }
+  nav { display:flex; gap:.75rem; justify-content:flex-end; margin-bottom:1rem; font-size:.9rem; } nav a { color:var(--accent); cursor:pointer; }
+  [hidden] { display:none !important; }
+</style>
+</head>
+<body>
+<main>
+  <nav><a id="to-nl" role="button">Nederlands</a><a id="to-en" role="button">English</a></nav>
+  <h1 id="title"></h1>
+  <p id="lead"></p>
+  <div class="card">
+    <button id="stop" type="button"></button>
+    <button id="back" type="button" class="ghost" hidden></button>
+    <div id="msg" role="status" aria-live="polite"></div>
+  </div>
+  <p style="margin-top:1.25rem;font-size:.9rem" id="note"></p>
+</main>
+<script>
+(function () {
+  'use strict';
+  var API = { url: 'https://tljjfntrvzawptrhyyvn.supabase.co', key: 'sb_publishable_7A9JwygeKBsbJAAmOZAg2A_kdVqOW4J' };
+  var params = new URLSearchParams(location.search);
+  var token = params.get('t') || '';
+  var lang = params.get('l') === 'en' ? 'en' : params.get('l') === 'nl' ? 'nl' : (/^nl/i.test(navigator.language) ? 'nl' : 'en');
+  var T = {
+    nl: { title: 'E-mailvoorkeuren', lead: 'Wil je geen updates over de uFlow-bèta meer ontvangen? Eén tik en we sturen je niets meer.', stop: 'Stop bètaberichten', back: 'Toch weer berichten ontvangen',
+      done: 'Klaar. Je ontvangt geen bètaberichten meer.', undone: 'Prima, je ontvangt weer bètaberichten.', bad: 'Deze link werkt niet meer. Mail uflow.ios@gmail.com en we regelen het.', err: 'Het is niet gelukt. Probeer het later opnieuw of mail uflow.ios@gmail.com.',
+      note: 'Bevestigingen van wat je zelf hebt gedaan, zoals je aanmelding, blijven mogelijk. Op verzoek verwijderen we je gegevens: mail uflow.ios@gmail.com.' },
+    en: { title: 'Email preferences', lead: 'Do you want to stop receiving updates about the uFlow beta? One tap and we will not email you again.', stop: 'Stop beta updates', back: 'Start receiving beta updates again',
+      done: 'Done. You will not receive beta updates any more.', undone: 'Fine, you will receive beta updates again.', bad: 'This link no longer works. Email uflow.ios@gmail.com and we will sort it out.', err: 'That did not work. Try again later or email uflow.ios@gmail.com.',
+      note: 'Confirmations of something you did yourself, such as your sign-up, may still be sent. We delete your data on request: email uflow.ios@gmail.com.' },
+  };
+  function $(id) { return document.getElementById(id); }
+  function say(text, cls) { $('msg').textContent = text || ''; $('msg').className = cls || ''; }
+  function paint() {
+    var t = T[lang]; document.documentElement.lang = lang;
+    $('title').textContent = t.title; $('lead').textContent = t.lead; $('stop').textContent = t.stop; $('back').textContent = t.back; $('note').textContent = t.note;
+  }
+  function call(unsubscribed) {
+    if (!/^[0-9a-f-]{36}$/i.test(token)) { say(T[lang].bad, 'bad'); return Promise.resolve(); }
+    $('stop').disabled = true; $('back').disabled = true; say('…');
+    return fetch(API.url + '/rest/v1/rpc/beta_set_unsubscribed', { method: 'POST', headers: { 'Content-Type': 'application/json', apikey: API.key, Authorization: 'Bearer ' + API.key }, body: JSON.stringify({ p_token: token, p_unsubscribed: unsubscribed }) })
+      .then(function (res) { if (!res.ok) throw new Error(String(res.status)); return res.json(); })
+      .then(function (answer) {
+        if (answer !== 'ok') { say(T[lang].bad, 'bad'); return; }
+        say(unsubscribed ? T[lang].done : T[lang].undone, 'ok');
+        $('stop').hidden = !!unsubscribed; $('back').hidden = !unsubscribed;
+      })
+      .catch(function () { say(T[lang].err, 'bad'); })
+      .then(function () { $('stop').disabled = false; $('back').disabled = false; });
+  }
+  $('stop').addEventListener('click', function () { call(true); });
+  $('back').addEventListener('click', function () { call(false); });
+  $('to-nl').addEventListener('click', function () { lang = 'nl'; paint(); });
+  $('to-en').addEventListener('click', function () { lang = 'en'; paint(); });
+  paint();
+  if (!token) say(T[lang].bad, 'bad');
+})();
+</script>
+</body>
+</html>

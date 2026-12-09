@@ -176,6 +176,15 @@ if (form) {
       if (answer === "invalid_email") { showError("email", true); form.elements.email.focus(); return; }
       if (answer !== "ok") throw new Error(String(answer));
       try { localStorage.setItem("uflow-beta", JSON.stringify([...done, email])); } catch (e) {}
+      // The registration is already saved. Ask the e-mail function to send the queued confirmation. This is
+      // fire-and-forget: if it fails or the function is not set up yet, the e-mail stays queued and nothing is lost.
+      try {
+        fetch(BETA_API.url + "/functions/v1/beta-email", {
+          method: "POST", keepalive: true,
+          headers: { "Content-Type": "application/json", apikey: BETA_API.key },
+          body: JSON.stringify({ action: "process" }),
+        }).catch(function () {});
+      } catch (e) {}
       showResult("success");
     } catch (err) {
       showAlert(navigator.onLine ? "error" : "offline");
